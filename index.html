@@ -1,6 +1,6 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Titan Typing Master</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Titan Typing Master — V6 Focus Studio</title>
 <meta name="description" content="Titan Typing Master: a free, offline touch-typing tutor with structured lessons, timed tests, games and live statistics.">
-<meta name="theme-color" content="#070b22"><meta property="og:title" content="Titan Typing Master"><meta property="og:type" content="website">
+<meta name="theme-color" content="#080f1d"><meta property="og:title" content="Titan Typing Master"><meta property="og:type" content="website">
 <meta property="og:description" content="Learn touch typing with structured lessons, timed tests, games and real statistics. Works offline.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300e5ff'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='700' text-anchor='middle' fill='%2302030a' font-family='Arial'%3ET%3C/text%3E%3C/svg%3E">
 <style>
@@ -180,78 +180,218 @@ body.hm .fw{background:#041a2e;color:#00e5ff;border:1px solid #00e5ff;box-shadow
 .md h2{margin:0 0 6px;color:#00e5ff;letter-spacing:2px;text-transform:uppercase;font-size:16px}.md input{width:100%;margin:12px 0}
 body.lite *{animation:none!important;box-shadow:none!important;backdrop-filter:none!important;text-shadow:none!important;filter:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.tb.tl{display:block;height:auto;min-height:132px;overflow:visible}
-.tb.tl span{min-width:42px;height:42px}.tb.tl span[data-s]{min-width:64px}
-.pg{display:none;flex-wrap:wrap;gap:14px 30px}.pg.on{display:flex}.wg{display:flex;gap:8px}
-.k{height:clamp(26px,4.6vh,36px)}.vk{margin-top:4px}.fg{margin:4px 0}
-.hd{height:clamp(80px,14vh,120px);width:100%;max-width:900px;margin-top:2px}
-.pm{fill:#f4d3b3;stroke:#c9996f;stroke-width:2}body.hm .pm{fill:#ffffff0c;stroke:#7aa2ff44}
-body.hm .k.okp{outline:3px solid #2cff8f;box-shadow:0 0 18px #2cff8f;opacity:1}
-body.hm .k.erp{outline:3px solid #ff2b55;box-shadow:0 0 18px #ff2b55;opacity:1}
-#view{position:relative;isolation:isolate}#bg{position:absolute;left:0;top:0;z-index:-1;pointer-events:none}
-#chip{font:12px ui-monospace,Consolas,monospace;letter-spacing:1px;color:#00e5ff;border:1px solid #00e5ff66;border-radius:20px;padding:2px 12px;text-transform:none;box-shadow:0 0 12px #00e5ff33}
-.ach{display:flex;flex-wrap:wrap;gap:10px}.bd{width:128px;text-align:center;padding:10px 6px;border:1px solid #00e5ff33;border-radius:10px;opacity:.35;filter:grayscale(1)}
-.bd.on{opacity:1;filter:none;box-shadow:0 0 16px #00e5ff44;border-color:#00e5ff99}.bd span{font-size:28px;display:block}.bd b{display:block;font-size:13px;color:#fff}.bd small{font-size:11px;color:#9fb0e6}
-.lc{width:100%;height:90px;display:block}
-body.mn{background:#f5f2ea;color:#1c1b19;font-family:Georgia,serif}
-body.mn .tt{background:none;box-shadow:none;border-bottom:1px solid #ddd8cb;color:#1c1b19;font:400 15px Georgia,serif;letter-spacing:6px;text-transform:lowercase}
-body.mn .logo{background:none;border:1.5px solid #1c1b19;color:#1c1b19;box-shadow:none;border-radius:50%;font-weight:400}
-body.mn .tool{background:none;border-bottom:1px solid #ddd8cb}body.mn #cr{color:#8a8578;font-size:13px}
-body.mn button{background:none;border:1px solid #1c1b19;border-radius:0;color:#1c1b19;font:400 12px ui-monospace,Consolas,monospace;letter-spacing:1px;text-transform:uppercase;padding:6px 14px}
-body.mn button:hover{background:#1c1b19;color:#f5f2ea}body.mn button.p{background:#1c1b19;color:#f5f2ea}body.mn button.p:hover{background:#3a3834}
-body.mn .side{background:none;border-right:1px solid #ddd8cb}
-body.mn .side a{color:#8a8578;border:0;border-radius:0;border-left:2px solid transparent;font-size:14px}body.mn .side a i{color:#8a8578}
-body.mn .side a:hover{background:none;color:#1c1b19}body.mn .side a.on{background:none;color:#1c1b19;border-left-color:#1c1b19;box-shadow:none;font-weight:400}
-body.mn #view{background:#f5f2ea;color:#1c1b19;padding:28px 40px}
-body.mn h1{font:400 30px Georgia,serif;color:#1c1b19;letter-spacing:0;text-transform:none}
-body.mn .sub,body.mn .fg{color:#8a8578}
-body.mn .status{background:none;border-top:1px solid #ddd8cb;color:#8a8578;font:11px ui-monospace,Consolas,monospace}
-body.mn .box,body.mn .gl,body.mn .pan{background:none;border:0;border-top:1px solid #1c1b19;border-radius:0;box-shadow:none;padding:0}
-body.mn .gl{padding:14px 0}
-body.mn .box h2,body.mn .gl h3{background:none;color:#8a8578;font:11px ui-monospace,Consolas,monospace;letter-spacing:2px;text-transform:uppercase;padding:10px 0 4px}
-body.mn .in{padding:6px 0 14px}
-body.mn .stat b,body.mn .tb2,body.mn .strip b{background:none;-webkit-text-fill-color:initial;filter:none;font:400 30px Georgia,serif;color:#1c1b19}
-body.mn .stat small,body.mn .gl small{color:#8a8578}
-body.mn .strip{background:none;border:0;padding:0;gap:44px;font:11px ui-monospace,Consolas,monospace;letter-spacing:2px;text-transform:uppercase;color:#8a8578}
-body.mn .strip span{display:flex;flex-direction:column-reverse}
-body.mn .bar{height:2px;background:#ddd8cb;border:0;border-radius:0}body.mn .bar i{background:#1c1b19}
-body.mn .tb{background:none;border:0;border-radius:0;color:#b9b4a8}
-.rl{display:inline-block;position:relative;white-space:pre;transition:transform .12s ease-out}
-body.mn .tb.rail{height:150px;margin:18px 0 8px;border-top:1px solid #ddd8cb;border-bottom:1px solid #ddd8cb;padding:0;overflow:hidden;font:400 46px/150px 'Courier New',ui-monospace,monospace;white-space:pre;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
-body.mn .tb.rail span{color:#7d786b}body.mn .tb.rail span.ok{color:#1c1b19;opacity:.2}
-body.mn .tb.rail span.cur{color:#1c1b19;background:none;border-bottom:3px solid #1c1b19;box-shadow:none;animation:none;outline:none;border-radius:0}
-body.mn .tb.rail span.bad{color:#c4452d;background:none;border-bottom:3px solid #c4452d}
-body.mn .k{background:transparent!important;border:1px solid #cfc9ba;border-radius:3px;box-shadow:none;color:#8a8578;font:10px ui-monospace,Consolas,monospace}
-body.mn .k.nx{background:#1c1b19!important;color:#f5f2ea;border-color:#1c1b19;outline:none;animation:none;box-shadow:none}
-body.mn .k.pr{filter:none;background:#e6e1d4!important;transform:none}
-body.mn .k.okp{outline:2px solid #2f7d4f;box-shadow:none}body.mn .k.erp{outline:2px solid #c4452d;box-shadow:none}
-body.mn .fi rect,body.mn .pm{fill:none;stroke:#cfc9ba;stroke-width:1.5}body.mn .fi.on rect{fill:#1c1b19;stroke:#1c1b19}body.mn .fi .d{fill:#c4452d;stroke:none}
-body.mn .hero{background:none;box-shadow:none;border-radius:0;border-bottom:1px solid #1c1b19;padding:34px 0;animation:none;color:#1c1b19}
-body.mn .hero:before,body.mn .hero:after{display:none}
-body.mn .hh{font:400 44px Georgia,serif;color:#1c1b19;text-shadow:none}body.mn .eb,body.mn .hp{color:#8a8578}
-body.mn .cta,body.mn .gh{border-radius:0;box-shadow:none;font:400 12px ui-monospace,Consolas,monospace;letter-spacing:2px;text-transform:uppercase;padding:14px 28px}
-body.mn .cta{background:#1c1b19;color:#f5f2ea;border:0}body.mn .gh{background:none;border:1px solid #1c1b19;color:#1c1b19}
-body.mn .rb{stroke:#ddd8cb;stroke-width:3}body.mn .rf{stroke:#1c1b19;stroke-width:3;filter:none}body.mn .rt{color:#1c1b19}body.mn .rt b{font:400 32px Georgia,serif}
-body.mn .by{background:none;border:0;box-shadow:none;padding:0;color:#8a8578;text-transform:none;letter-spacing:1px;font:12px ui-monospace,Consolas,monospace;margin-bottom:6px;animation:none}
-body.mn .by:before{display:none}body.mn .by b{background:none;-webkit-text-fill-color:initial;color:#1c1b19;font-size:12px}
-body.mn .qc:hover{transform:none;background:#ece8dc;border-color:#1c1b19}body.mn .qc b{color:#1c1b19;font-weight:400;font-size:18px}
-body.mn .rr{border-bottom:1px solid #ddd8cb}body.mn .pl{background:none!important;border:1px solid #1c1b19;color:#1c1b19;border-radius:0}
-body.mn .ch div{background:#1c1b19;box-shadow:none}body.mn .ch s,body.mn .cl span{color:#8a8578}body.mn .emp,body.mn .empty{color:#8a8578}
-body.mn .bd{border:1px solid #ddd8cb;border-radius:0}body.mn .bd.on{border-color:#1c1b19;box-shadow:none}body.mn .bd b{color:#1c1b19;font-weight:400}body.mn .bd small{color:#8a8578}
-body.mn select,body.mn input,body.mn textarea{background:none;color:#1c1b19;border:1px solid #1c1b19;border-radius:0;padding:6px 10px;font:inherit}
-body.mn input[type=checkbox]{accent-color:#1c1b19;width:auto}body.mn label{color:#1c1b19}
-body.mn table{color:#1c1b19}body.mn th{background:none;color:#8a8578;font:11px ui-monospace,Consolas,monospace;letter-spacing:2px;text-transform:uppercase}body.mn td,body.mn th{border-bottom:1px solid #ddd8cb}
-body.mn .arena{background:none;border:1px solid #1c1b19;border-radius:0;box-shadow:none}
-body.mn .fw{background:#f5f2ea;color:#1c1b19;border:1px solid #1c1b19;border-radius:0;font-family:'Courier New',monospace;box-shadow:none}body.mn .fw u{color:#c4452d}
-body.mn .lane span{color:#1c1b19}body.mn .stars{color:#1c1b19;filter:none;letter-spacing:8px}body.mn .stars s{color:#ddd8cb}
-body.mn .lc polyline{stroke:#1c1b19}body.mn .lc stop{stop-color:#1c1b19}
-body.mn #chip{color:#1c1b19;border:1px solid #1c1b19;border-radius:0;box-shadow:none}
-body.mn .toast{background:#1c1b19;color:#f5f2ea;border:0;border-radius:0;box-shadow:none}
-body.mn .ov{background:#f5f2eacc}body.mn .md{background:#f5f2ea;border:1px solid #1c1b19;border-radius:0;box-shadow:none;color:#1c1b19}body.mn .md h2{color:#1c1b19}
-body.mn *::-webkit-scrollbar-thumb{background:#cfc9ba}body.mn :focus-visible{outline:2px solid #1c1b19;box-shadow:none}
-#thb{padding:2px 10px;margin:0 0 0 8px;border-radius:20px;font-size:14px}body.mn #thb{border-radius:0}
+</style><style>
+
+/* TITAN V5 — Premium Interface layer */
+:root{
+  --face:#080f1d;--panel:#111c2e;--line:#263750;--ink:#e8f0fb;
+  --b1:#22c5d8;--b2:#1596b5;--sel:#12364a;
+  --titan-bg:#080f1d;--titan-card:#111c2e;--titan-muted:#91a4bb;
+}
+html,body{min-height:100%;background:var(--titan-bg);color:var(--ink)}
+body.hm{background:#080f1d;color:#e8f0fb;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0}
+#app{min-height:100dvh}
+body.hm .tt{
+  min-height:64px;padding:0 24px;background:#0b1525;border:0;border-bottom:1px solid #203149;
+  box-shadow:0 4px 18px #02081735;letter-spacing:0;text-transform:none;font-size:16px;font-weight:700
+}
+body.hm .tt:after{display:none}
+body.hm .logo{
+  width:34px;height:34px;border-radius:11px;background:#20bfd0;color:#06202a;
+  box-shadow:none;font-size:19px;font-weight:850
+}
+body.hm .tool{
+  min-height:48px;padding:7px 24px;background:#0b1525;border:0;border-bottom:1px solid #203149
+}
+body.hm #cr{color:#91a4bb;font-size:13px}
+body.hm #cr span+span:before{color:#53677f}
+body.hm .body{background:#080f1d}
+body.hm .side{
+  width:238px;padding:16px 12px;background:#0b1525;border:0;border-right:1px solid #203149
+}
+body.hm .side a{
+  gap:12px;align-items:center;padding:11px 13px;margin:3px 0;border:1px solid transparent;
+  border-radius:10px;color:#a9bad0;font-size:13px;font-weight:550;transition:background .18s,border-color .18s,color .18s
+}
+body.hm .side a i{width:20px;color:#8da4bd;font-size:17px}
+body.hm .side a:hover{background:#13243a;border-color:#263d56;box-shadow:none;color:#fff}
+body.hm .side a.on{
+  background:#123344;border:1px solid #1d5365;color:#e8fbff;
+  box-shadow:inset 3px 0 #26c6d8
+}
+body.hm .side a.on i{color:#4cdeeb}
+body.hm #view{
+  padding:26px clamp(16px,3vw,38px);color:#e8f0fb;
+  background:radial-gradient(800px 360px at 8% -15%,#16364a55,transparent 65%),#080f1d
+}
+body.hm h1{
+  color:#f0f6ff;font-size:25px;letter-spacing:-.5px;text-transform:none;text-shadow:none;
+  font-weight:750;margin-bottom:6px
+}
+body.hm .sub,body.hm .fg{color:#91a4bb}
+body.hm .status{
+  min-height:30px;padding:6px 18px;background:#0b1525;border:0;border-top:1px solid #203149;
+  color:#8297b1;font:12px ui-sans-serif,system-ui,sans-serif
+}
+body.hm .gl,body.hm .box,body.hm .pan,body.hm .strip,body.hm .titan-card{
+  background:#111c2e;border:1px solid #263750;border-radius:14px;
+  box-shadow:0 5px 18px #02081722;backdrop-filter:none
+}
+body.hm .gl:before,body.hm .box:before{display:none}
+body.hm .gl:hover,body.hm .box:hover{border-color:#38536e;box-shadow:0 8px 24px #02081735}
+body.hm .gl{padding:17px;animation:none}
+body.hm .gl small,body.hm .stat small,body.hm .empty{color:#91a4bb}
+body.hm .gl h3,body.hm .box h2,body.hm .pan h3{
+  color:#dce9f8;background:none;text-transform:none;letter-spacing:0;font-size:14px;font-weight:700
+}
+body.hm .box h2{padding:13px 16px;border-bottom:1px solid #263750}
+body.hm .box .in{padding:15px 16px}
+body.hm .tb2,body.hm .strip b,body.hm .stat b{
+  background:none;color:#48d3df;-webkit-text-fill-color:#48d3df;filter:none;
+  font-family:inherit;text-shadow:none;font-weight:750
+}
+body.hm .tb2{font-size:29px}
+body.hm .strip{
+  gap:12px 24px;padding:13px 16px;margin-bottom:12px;color:#91a4bb
+}
+body.hm .strip b{font-size:18px}
+body.hm .bar,body.hm .titan-meter{
+  height:9px;background:#1c2b40;border:0;border-radius:99px;overflow:hidden
+}
+body.hm .bar i,body.hm .titan-meter i{
+  background:linear-gradient(90deg,#20b9cc,#45d4d4);box-shadow:none;border-radius:99px
+}
+body.hm button{
+  padding:9px 15px;margin:3px;border:1px solid #304761;border-radius:9px;
+  background:#17263a;color:#dce9f8;text-transform:none;letter-spacing:0;
+  font:600 13px ui-sans-serif,system-ui,sans-serif;box-shadow:none;transition:background .16s,border-color .16s,transform .16s
+}
+body.hm button:hover{background:#203650;border-color:#4a6b89;box-shadow:none;transform:translateY(-1px)}
+body.hm button.p,body.hm button.p:hover{
+  background:#20b9cc;border:1px solid #20b9cc;color:#06202a;font-weight:750;box-shadow:none
+}
+body.hm .cta,body.hm .cta:hover{
+  padding:11px 19px;border:0;border-radius:10px;background:#20b9cc;color:#06202a;
+  font-size:14px;box-shadow:none
+}
+body.hm .gh,body.hm .gh:hover{
+  padding:11px 18px;border:1px solid #456078;border-radius:10px;background:#14243a;color:#e4eef9
+}
+body.hm input,body.hm select,body.hm textarea{
+  max-width:100%;background:#0b1627;color:#e8f0fb;border:1px solid #304761;
+  border-radius:9px;padding:10px 12px;font:inherit
+}
+body.hm input:focus,body.hm select:focus,body.hm textarea:focus{
+  outline:2px solid #27bfd0;outline-offset:1px;border-color:#27bfd0
+}
+body.hm option{background:#0b1627;color:#e8f0fb}
+body.hm label{color:#b8c9dc}
+body.hm table{color:#dce9f8}
+body.hm th{background:#17263a;color:#bcd0e4}
+body.hm td,body.hm th{border-color:#293c54;padding:8px 10px}
+body.hm .hero{
+  padding:25px 27px;border:1px solid #28546a;border-radius:17px;
+  background:linear-gradient(115deg,#12364a,#155064);box-shadow:none;animation:none
+}
+body.hm .hero:before,body.hm .hero:after{display:none}
+body.hm .eb{color:#9cc8d5;letter-spacing:1.5px}
+body.hm .hh{color:#f4fbff;font-size:30px;font-weight:750}
+body.hm .hp{color:#c0d7e4}
+body.hm .rg{width:132px;height:132px}
+body.hm .rb{stroke:#ffffff22}
+body.hm .rf{stroke:#4cdeeb;filter:none}
+body.hm .rt{color:#f4fbff}
+body.hm .rt b{font-family:inherit;font-size:27px}
+body.hm .tiles{gap:12px}
+body.hm .cols{gap:14px}
+body.hm .rr{border-color:#263750;padding:9px 0}
+body.hm .pl{border-radius:7px}
+body.hm .pl.g{background:#123d32;color:#6fe0b2}
+body.hm .pl.y{background:#46391b;color:#f3ce70}
+body.hm .pl.r{background:#49252e;color:#ff9ba8}
+body.hm .quick{gap:12px}
+body.hm .qc{cursor:pointer;transition:transform .16s,border-color .16s}
+body.hm .qc:hover{transform:translateY(-2px);border-color:#3d8494}
+body.hm .qc span{font-size:23px}
+body.hm .qc b{color:#eaf5ff}
+body.hm .by{
+  padding:5px 11px;margin-bottom:13px;border:1px solid #2b455e;border-radius:8px;
+  background:#101d30;color:#a8bfd4;box-shadow:none;letter-spacing:.2px;text-transform:none;font-size:11px
+}
+body.hm .by:before{display:none}
+body.hm .by b{color:#4bd2df;background:none;-webkit-text-fill-color:#4bd2df;font-size:12px}
+body.hm .tb{
+  min-height:150px;background:#0b1627;border:1px solid #2b4059;border-radius:12px;
+  color:#b5c7dc;box-shadow:none;font-size:21px
+}
+body.hm .tb span.ok{color:#54d99a}
+body.hm .tb span.bad{background:#a83248;color:#fff}
+body.hm .tb span.cur{background:#1b5365;color:#fff;box-shadow:0 0 0 1px #42cbd8;animation:none}
+body.hm .tb.tl{background:#0b1627;border-color:#2b4059}
+body.hm .tb.tl span{background:#17263a;border:1px solid #344c67;color:#dce9f8;border-radius:7px;box-shadow:none}
+body.hm .tb.tl span.ok{background:#123d32;border:1px solid #318b70;color:#8de0bf;box-shadow:none;animation:none}
+body.hm .tb.tl span.cur{background:#176075;color:#fff;border:1px solid #55d5e1;transform:none;box-shadow:none;animation:none}
+body.hm .tb.tl span.bad{background:#592938;border-color:#b84d66;color:#fff;box-shadow:none}
+body.hm .k{
+  background:#17263a!important;border:1px solid #354b64;border-radius:6px;
+  color:#dce9f8;box-shadow:inset 0 -2px #091321,0 1px 2px #0003;transition:none
+}
+body.hm .k.nx{outline:2px solid #36c7d5;box-shadow:0 0 0 3px #36c7d522}
+body.hm .k.pr{filter:brightness(1.35);transform:translateY(1px)}
+body.hm .k.dim{opacity:.28}
+body.hm .lg span{border:1px solid #334b64;color:#c7d7e8;border-radius:6px}
+body.hm .pan{padding:14px}
+body.hm .pb2 i{background:#1d3046;border:0;border-radius:5px 5px 0 0}
+body.hm .pb2 i.on{background:#28bdce;box-shadow:none}
+body.hm .arena{
+  border:1px solid #2d6174;border-radius:14px;background:#0b1627;
+  box-shadow:inset 0 0 30px #0e435522
+}
+body.hm .fw{background:#132c40;color:#5bd9e2;border:1px solid #2c7b8b;box-shadow:none;border-radius:7px}
+body.hm .lane span{color:#b8c9dc}
+body.hm .stars{color:#e8bd61;filter:none}
+body.hm .stars s{color:#40516a}
+body.hm .toast{background:#12243a;border:1px solid #2d7180;color:#e8f0fb;box-shadow:0 8px 28px #0006}
+body.hm .ov{background:#020817bb}
+body.hm .md{background:#111c2e;border:1px solid #36536b;border-radius:16px;box-shadow:0 20px 70px #0008;color:#e8f0fb}
+body.hm .md h2{color:#4bd2df;letter-spacing:0;text-transform:none}
+body.hm :focus-visible{outline:2px solid #43cbd7;outline-offset:2px;box-shadow:none}
+body.hm .ch div{background:linear-gradient(#4bd2df,#188ba8);box-shadow:none}
+body.hm .ch s,body.hm .cl span{color:#91a4bb}
+body.hm .fi rect{fill:#17263a;stroke:#3d566f}
+body.hm .fi.on rect{fill:#174e5d;stroke:#4bd2df}
+body.hm .fi .d{fill:#4bd2df}
+body.hm .shk{animation:sk .15s}
+body.hm .tb .cur{animation:none}
+body.hm .hero .rg .rf{filter:none}
+body.hm .titan-card{padding:16px;margin:10px 0}
+body.hm .titan-card h2{color:#dce9f8;font-size:15px}
+body.hm .titan-card small{color:#91a4bb}
+@media(max-width:820px){
+  .body{flex-direction:column}
+  body.hm .side{width:100%;height:auto;max-height:none;display:flex;gap:5px;overflow-x:auto;overflow-y:hidden;padding:8px 10px;border-right:0;border-bottom:1px solid #203149}
+  body.hm .side a{flex:none;white-space:nowrap;padding:9px 11px;margin:0}
+  body.hm .side a span{display:inline}
+  body.hm .side a i{width:auto}
+  body.hm #view{padding:18px 14px}
+  body.hm .tt{min-height:56px;padding:0 14px}
+  body.hm .tool{padding:7px 14px}
+  body.hm .hero{padding:20px}
+  body.hm .rg{width:112px;height:112px;align-self:center}
+  body.hm .strip{gap:9px 16px}
+}
+@media(max-width:480px){
+  body.hm .side a{font-size:12px;padding:8px 9px}
+  body.hm .side a i{display:none}
+  body.hm .hero{gap:12px}
+  body.hm .hh{font-size:25px}
+  body.hm .tb{font-size:17px;padding:9px}
+  body.hm .strip{font-size:12px}
+  body.hm .strip b{font-size:15px}
+}
+
 </style></head><body class="hm"><noscript>Please enable JavaScript to use Titan Typing Master.</noscript><div id="app">
-<header class="tt"><span class="logo">T</span><b>Titan Typing Master</b><span class="sp"></span><span id="chip"></span><button id="thb" title="Switch theme">◐</button></header>
+<header class="tt"><span class="logo">T</span><b>Titan Typing Master</b></header>
 <div class="tool"><div id="cr"></div><span class="sp"></span><div id="act"></div></div>
 <div class="body"><nav id="nav" class="side" aria-label="Main navigation"></nav><main id="view" tabindex="-1"></main></div>
 <footer class="status"><span id="pg"></span><span class="sp"></span><span id="sk">Press any key to test your keyboard</span></footer></div>
@@ -260,31 +400,10 @@ body.mn *::-webkit-scrollbar-thumb{background:#cfc9ba}body.mn :focus-visible{out
 const $=s=>document.querySelector(s),V=$('#view'),A=$('#act'),H=(e,h)=>{e.innerHTML=h};
 const LS={g(k,d){try{const v=JSON.parse(localStorage.getItem('tm_'+k));return v==null?d:v}catch(e){return d}},s(k,v){try{localStorage.setItem('tm_'+k,JSON.stringify(v))}catch(e){}}};
 let NM=(()=>{try{return JSON.parse(localStorage.getItem('tm_name'))||''}catch(e){return ''}})();
-let S=Object.assign({bs:true,kb:true,sk:true,se:true,sc:true,fx:true,th:'neon'},LS.g('set',{})),R=LS.g('res',[]),PG=LS.g('prog',{}),CL=null;
-const MN=()=>S.th==='min';
-const applyTheme=()=>{document.body.classList.toggle('hm',!MN());document.body.classList.toggle('mn',MN());document.body.classList.toggle('lite',!S.fx)};
+let S=Object.assign({bs:true,kb:true,sk:true,se:true,sc:true,fx:true},LS.g('set',{})),R=LS.g('res',[]),PG=LS.g('prog',{}),CL=null;
 const toast=m=>{const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)};
 const share=r=>{const t='I just typed '+Math.round(r.wpm)+' WPM at '+r.acc.toFixed(0)+'% accuracy on Titan Typing Master!';if(navigator.share)navigator.share({text:t}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Copied to clipboard'),()=>toast('Copy not available'));else toast('Sharing not available here')};
 function welcome(){const o=document.createElement('div');o.className='ov';o.innerHTML='<div class=md><h2>Welcome to Titan</h2><p>What should we call you? Your name stays on this device.</p><input id=wn maxlength=24 placeholder="Your name"><button class=p id=wg>Start typing</button></div>';document.body.appendChild(o);const f=()=>{NM=$('#wn').value.trim().slice(0,24)||'Typist';LS.s('name',NM);o.remove();route()};$('#wg').onclick=f;$('#wn').onkeydown=e=>{if(e.key==='Enter')f();e.stopPropagation()};$('#wn').focus()}
-const xp=()=>R.reduce((s,r)=>s+(r.ok||0),0),lvl=x=>Math.floor(Math.sqrt(x/150))+1;
-const chip=()=>{const x=xp();$('#chip').textContent='LV '+lvl(x)+' \u00B7 '+x+' XP'};
-const streak=()=>{const ds=new Set(R.map(r=>new Date(r.ts).toDateString()));let st=0,d=new Date();if(!ds.has(d.toDateString()))d.setDate(d.getDate()-1);while(ds.has(d.toDateString())){st++;d.setDate(d.getDate()-1)}return st};
-const ACH=()=>{const best=R.length?Math.max(...R.map(x=>x.wpm)):0,chars=R.reduce((s,r)=>s+r.chars,0),secs=R.reduce((s,r)=>s+r.secs,0),st=streak();return[
-['\u{1F463}','First steps','Complete a lesson',Object.keys(PG).length>=1],
-['\u{1F3E0}','Home row hero','Finish all 5 Home row lessons',[0,1,2,3,4].every(i=>PG['1.'+i])],
-['\u{1F3AF}','Sharpshooter','100% accuracy on 30+ keys',R.some(r=>r.acc>=100&&r.chars>=30)],
-['\u26A1','Quick fingers','Reach 30 WPM',best>=30],
-['\u{1F680}','Speed demon','Reach 50 WPM',best>=50],
-['\u{1F525}','On fire','Combo of 50 correct keys',R.some(r=>(r.combo||0)>=50)],
-['\u{1F4C5}','Regular','3-day streak',st>=3],
-['\u23F3','Dedicated','30 minutes of practice',secs>=1800],
-['\u2328\uFE0F','Thousand keys','Type 1,000 characters',chars>=1000],
-['\u{1F3AE}','Player','Play a typing game',GM().length>0]]};
-const line=v=>{if(v.length<2)return '<p class=empty>Too short for a chart.</p>';const w=300,h=90,m=Math.max(...v,1),pt=v.map((y,i)=>(i/(v.length-1)*w).toFixed(1)+','+(h-4-y/m*(h-10)).toFixed(1)).join(' ');return '<svg class=lc viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none"><defs><linearGradient id=lg x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color="#00e5ff" stop-opacity=".45"/><stop offset=1 stop-color="#00e5ff" stop-opacity="0"/></linearGradient></defs><polygon points="0,'+h+' '+pt+' '+w+','+h+'" fill="url(#lg)"/><polyline points="'+pt+'" fill="none" stroke="#00e5ff" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'};
-const cnt=()=>{if(!S.fx)return;document.querySelectorAll('.grid .stat b').forEach(b=>{const t=b.textContent,m=t.match(/^(\d+(?:\.\d+)?)(%?)$/);if(!m)return;const n=+m[1],d=t.indexOf('.')>0?1:0,t0=performance.now();(function f(now){const k=Math.min(1,(now-t0)/700);b.textContent=(n*k).toFixed(d)+m[2];if(k<1)requestAnimationFrame(f)})(t0)})};
-function confetti(){const c=document.createElement('canvas');c.style.cssText='position:fixed;inset:0;pointer-events:none;z-index:60';c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);const x=c.getContext('2d'),cl=['#00e5ff','#ff2bd6','#2cff8f','#ffd34d','#8a5bff'],p=Array.from({length:140},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,vx:(Math.random()-.5)*3,vy:2+Math.random()*4,s:4+Math.random()*6,c:cl[Math.random()*5|0],r:Math.random()*6}));let t=0;(function f(){x.clearRect(0,0,c.width,c.height);p.forEach(q=>{q.x+=q.vx;q.y+=q.vy;q.r+=.15;x.save();x.translate(q.x,q.y);x.rotate(q.r);x.fillStyle=q.c;x.fillRect(-q.s/2,-q.s/2,q.s,q.s*.6);x.restore()});if(++t<150)requestAnimationFrame(f);else c.remove()})()}
-let BGR=0;
-function constel(){if(!S.fx||MN())return;const c=document.createElement('canvas');c.id='bg';V.prepend(c);const w=c.width=V.clientWidth,h=c.height=Math.max(V.scrollHeight,V.clientHeight),x=c.getContext('2d'),n=Math.min(70,w*h/16000|0),p=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}));(function f(){x.clearRect(0,0,w,h);x.fillStyle='#00e5ff';p.forEach(a=>{a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1;x.fillRect(a.x,a.y,2,2)});for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const d=Math.hypot(p[i].x-p[j].x,p[i].y-p[j].y);if(d<110){x.strokeStyle='rgba(0,229,255,'+(.25*(1-d/110))+')';x.beginPath();x.moveTo(p[i].x,p[i].y);x.lineTo(p[j].x,p[j].y);x.stroke()}}BGR=requestAnimationFrame(f)})()}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const W='the of and to in is you that it he was for on are as with his they at be this from have or by one had not but what all were when we there can an your which their said if do will each about how up out them then she many some so these would other into has more her two like him see time could no make than first been its who now people my made over did down only way find use may water long little very after words called just where most know'.split(' ');
 const SN=['The quick brown fox jumps over the lazy dog.','Practice makes perfect, so type a little every day.','Good posture helps you type faster and with less strain.','She sells sea shells by the sea shore, and he buys them.','Accuracy comes first; speed will follow with time.','Please send the report to the team before noon on Friday.','Learning to type without looking is a skill that lasts a lifetime.','Keep your wrists level and your fingers relaxed on the home row.','"Are you ready?" she asked, opening the old wooden door.','In 2024, our club grew from 12 members to 45 (a record!).'];
@@ -307,17 +426,17 @@ const CR=[
 ['Paragraphs',[['Beginner',sen(4)],['Intermediate',sen(7)],['Advanced',sen(10)]]],
 ['Advanced typing',[['Numbers and text',()=>rep(()=>rnd(SN)+' '+num(),4)],['Complex punctuation',()=>rep(()=>'"'+rnd(W)+', '+rnd(W)+'?" (' +num()+'); '+rnd(W)+'.',5)],['Long passages',sen(14)],['Challenging vocabulary',()=>rep(()=>rnd(DW),30)]]]];
 // sound
-let AC;const beep=(f,d,v,ty)=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=ty||'sine';o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}};
-const sfx=t=>{if(t==='k'&&S.sk){const m=S.snd||'click';m==='soft'?beep(620,.04,.025,'sine'):m==='retro'?beep(330,.05,.03,'square'):beep(1500,.012,.02,'square')}if(t==='e'&&S.se)beep(180,.09,.06);if(t==='c'&&S.sc){beep(660,.1,.05);setTimeout(()=>beep(880,.15,.05),110)}};
+let AC;const beep=(f,d,v)=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}};
+const sfx=t=>{if(t==='k'&&S.sk)beep(900,.02,.02);if(t==='e'&&S.se)beep(180,.09,.06);if(t==='c'&&S.sc){beep(660,.1,.05);setTimeout(()=>beep(880,.15,.05),110)}};
 // keyboard
 const SH={};'!1@2#3$4%5^6&7*8(9)0_-+={[}]|\\:;"\'<,>.?/~`'.replace(/(.)(.)/g,(m,a,b)=>(SH[a]=b,m));
 const FG={};['`1qaz','2wsx','3edc','4rfv5tgb','6yhn7ujm','8ik,','9ol.','0p;/-=[]\\\''].forEach((s,f)=>[...s].forEach(c=>FG[c]=f));FG[' ']=8;
 const FC=['#f5a3a3','#f7c58b','#f4e48a','#9fdc9a','#8fd7d3','#8fb7ee','#c4a5ea','#ee9fcf','#ddd'],FN=['left pinky','left ring','left middle','left index','right index','right middle','right ring','right pinky','thumb'];
 const kk=(k,l,w,f)=>'<i class=k data-k="'+k+'" style="flex:'+w+';background:'+FC[f]+'">'+l+'</i>',row=a=>'<div class=kr>'+a.join('')+'</div>';
 const HANDS=()=>{const f=(n,x,y,h)=>'<g class=fi data-f='+n+'><rect x='+x+' y='+y+' width=34 height='+h+' rx=17 /><circle class=d cx='+(x+17)+' cy='+(y+17)+' r=8 /></g>';
-return '<svg class=hd viewBox="0 0 560 150"><rect class=pm x=36 y=112 width=222 height=34 rx=17 /><rect class=pm x=338 y=112 width=222 height=34 rx=17 />'+[[0,40,55,70],[1,100,35,90],[2,160,20,105],[3,220,35,90],[8,262,80,45],[8,302,80,45],[4,346,35,90],[5,406,20,105],[6,466,35,90],[7,526,55,70]].map(a=>f(...a)).join('')+'</svg>'};
-function VK(cp){const r=s=>[...s].map(c=>kk(c,c.toUpperCase(),1,FG[c]));
-return '<div class=vk>'+(cp?'':row(['Esc',...Array.from({length:12},(_,i)=>'F'+(i+1))].map(x=>kk(x.toLowerCase(),x,1,8))))+row([...r('`1234567890-='),kk('backspace','Bksp',2,7)])+row([kk('tab','Tab',1.5,0),...r('qwertyuiop[]\\')])+row([kk('capslock','Caps',1.8,0),...r("asdfghjkl;'"),kk('enter','Enter',2.2,7)])+row([kk('shift','Shift',2.4,0),...r('zxcvbnm,./'),kk('shift','Shift',2.8,7)])+row([kk(' ','Space',8,8)])+HANDS()+'</div>'}
+return '<svg class=hd viewBox="0 0 560 130">'+[[0,40,55,70],[1,100,35,90],[2,160,20,105],[3,220,35,90],[8,262,80,45],[8,302,80,45],[4,346,35,90],[5,406,20,105],[6,466,35,90],[7,526,55,70]].map(a=>f(...a)).join('')+'</svg>'};
+function VK(){const r=s=>[...s].map(c=>kk(c,c.toUpperCase(),1,FG[c]));
+return '<div class=vk>'+row(['Esc',...Array.from({length:12},(_,i)=>'F'+(i+1))].map(x=>kk(x.toLowerCase(),x,1,8)))+row([...r('`1234567890-='),kk('backspace','Bksp',2,7)])+row([kk('tab','Tab',1.5,0),...r('qwertyuiop[]\\')])+row([kk('capslock','Caps',1.8,0),...r("asdfghjkl;'"),kk('enter','Enter',2.2,7)])+row([kk('shift','Shift',2.4,0),...r('zxcvbnm,./'),kk('shift','Shift',2.8,7)])+row([kk(' ','Space',8,8)])+'<div class=lg>'+FN.map((n,i)=>'<span style="background:'+FC[i]+'">'+n+'</span>').join('')+'</div>'+HANDS()+'</div>'}
 const kEl=k=>[...document.querySelectorAll('.k')].filter(x=>x.dataset.k===k);
 function hint(c){document.querySelectorAll('.k.nx,.fi.on').forEach(x=>x.classList.remove('nx','on'));const e=$('#fg');if(c==null){if(e)e.textContent='';return}
 const b=SH[c]||c.toLowerCase(),sh=!!SH[c]||c!==c.toLowerCase(),f=FG[b];kEl(b).forEach(x=>x.classList.add('nx'));document.querySelectorAll('.fi').forEach(x=>{const n=+x.dataset.f;if(n===f||(sh&&n===(f<4?7:0)))x.classList.add('on')});if(sh){const s=kEl('shift')[f<4?1:0];s&&s.classList.add('nx')}
@@ -333,39 +452,33 @@ const wk=m=>Object.entries(m||{}).sort((a,b)=>b[1]-a[1]).slice(0,5).map(x=>(x[0]
 const PANEL='<aside class=pan><h3>Your Progress</h3><div class=pb2>'+Array.from({length:10},(_,k)=>'<i style="height:'+(18+k*9)+'px"></i>').join('')+'</div><button id=pz>Pause</button><button id=cn>Cancel</button></aside>';
 const STRIP='<div class=strip><span>Time <b id=tm>0:00</b></span><span>Net WPM <b id=wpm>0</b></span><span>Gross <b id=gw>0</b></span><span>Accuracy <b id=ac>100%</b></span><span>Errors <b id=er>0</b></span><span>Combo <b id=cb>0</b></span></div><div class=bar><i id=pb style="width:0"></i></div>';
 // typing engine
-const flash=(x,c)=>{x.classList.add(c);setTimeout(()=>x.classList.remove(c),350)};
-function Typer(box,text,o){const sg=c=>'<span'+(o.tiles&&c===' '?' data-s=1':'')+'>'+(o.tiles&&c===' '?'Space':c==='<'?'&lt;':c==='&'?'&amp;':c)+'</span>';
-function build(){const gs=[];let g='',n=0;[...text].forEach(c=>{g+=sg(c);if(c!==' ')n++;else{gs.push([g,n]);g='';n=0}});if(g)gs.push([g,n]);const pgs=[];let cur='',cn=0;gs.forEach(([h,k])=>{if(cn+k>16&&cur){pgs.push(cur);cur='';cn=0}cur+='<div class=wg>'+h+'</div>';cn+=k});if(cur)pgs.push(cur);return pgs.map(p=>'<div class=pg>'+p+'</div>').join('')}
-H(box,o.tiles?build():o.rail?'<div class=rl>'+[...text].map(sg).join('')+'</div>':[...text].map(sg).join(''));const S2=[...box.querySelectorAll('span')],PGS=[...box.querySelectorAll('.pg')],RL=box.querySelector('.rl');
-const showPg=()=>{if(!o.tiles)return;const cu=S2[Math.min(i,S2.length-1)].closest('.pg');PGS.forEach(p=>p.classList.toggle('on',p===cu))};
-const mv=()=>{if(!RL)return;const q=S2[Math.min(i,S2.length-1)];RL.style.transform='translateX('+(box.clientWidth/2-(q.offsetLeft+q.offsetWidth/2))+'px)'};
-var i=0,ok=0,bad=0,ks=0,t0=0,done=0,miss={},tm=0,pt=0,ps=0,cb=0,mx=0,hist=[],ls=0;const el=()=>t0?((ps||Date.now())-t0-pt)/1000:0,set=(id,v)=>{const x=$('#'+id);if(x)x.textContent=v};
-function stats(){const s=el(),m=Math.max(s,3)/60;return{hist,combo:mx,secs:s,gross:ks/5/m,wpm:ok/5/m,acc:ks?100*(ks-bad)/ks:100,chars:ks,ok,errs:bad,miss}}
-function tick(){const r=stats();if(t0&&r.secs>=ls+1){ls=Math.floor(r.secs);hist.push(Math.round(r.wpm))}set('tm',T(o.time?Math.max(0,o.time-r.secs):r.secs));set('wpm',Math.round(r.wpm));set('gw',Math.round(r.gross));set('ac',Math.round(r.acc)+'%');set('er',bad);const p=$('#pb');if(p)p.style.width=100*i/text.length+'%';o.onTick&&o.onTick(i,text.length,r);if(o.time&&r.secs>=o.time)fin()}
+function Typer(box,text,o){const sp=[...text].map(c=>'<span'+(o.tiles&&c===' '?' data-s=1':'')+'>'+(o.tiles&&c===' '?'Space':c==='<'?'&lt;':c==='&'?'&amp;':c)+'</span>');H(box,sp.join(''));const S2=[...box.children];
+let i=0,ok=0,bad=0,ks=0,t0=0,done=0,miss={},tm=0,pt=0,ps=0,cb=0,mx=0;const el=()=>t0?((ps||Date.now())-t0-pt)/1000:0,set=(id,v)=>{const x=$('#'+id);if(x)x.textContent=v};
+function stats(){const s=el(),m=Math.max(s,3)/60;return{combo:mx,secs:s,gross:ks/5/m,wpm:ok/5/m,acc:ks?100*(ks-bad)/ks:100,chars:ks,ok,errs:bad,miss}}
+function tick(){const r=stats();set('tm',T(o.time?Math.max(0,o.time-r.secs):r.secs));set('wpm',Math.round(r.wpm));set('gw',Math.round(r.gross));set('ac',Math.round(r.acc)+'%');set('er',bad);const p=$('#pb');if(p)p.style.width=100*i/text.length+'%';o.onTick&&o.onTick(i,text.length,r);if(o.time&&r.secs>=o.time)fin()}
 function stop(){done=1;clearInterval(tm);document.removeEventListener('keydown',key)}
 function fin(){if(done)return;stop();hint(null);tick();const r=stats();if(o.time)r.secs=Math.min(r.secs,o.time);sfx('c');o.onDone(r)}
-function key(e){if(done||ps)return;if(e.key==='Backspace'){e.preventDefault();if(o.bs&&i>0){S2[i].className='';i--;if(S2[i].className==='ok')ok--;S2[i].className='cur';showPg();mv();hint(text[i])}return}
+function key(e){if(done||ps)return;if(e.key==='Backspace'){e.preventDefault();if(o.bs&&i>0){S2[i].className='';i--;if(S2[i].className==='ok')ok--;S2[i].className='cur';hint(text[i])}return}
 if(e.key.length!==1||e.ctrlKey||e.altKey||e.metaKey)return;e.preventDefault();if(!t0){t0=Date.now();tm=setInterval(tick,200)}
-const w=text[i],pk=kEl(SH[e.key]||e.key.toLowerCase());ks++;if(e.key!==w){pk.forEach(x=>flash(x,'erp'));bad++;cb=0;set('cb',0);S2[i].className='bad';box.classList.remove('shk');void box.offsetWidth;box.classList.add('shk');miss[w]=(miss[w]||0)+1;sfx('e');const f=$('#fg');if(f)f.textContent='Wrong key \u2013 press "'+(w===' '?'Space':w)+'" to continue';return}
-pk.forEach(x=>flash(x,'okp'));ok++;cb++;if(cb>mx)mx=cb;set('cb',cb);S2[i].className='ok';sfx('k');
-i++;if(i>=text.length)return fin();S2[i].className='cur';if(o.tiles)showPg();else if(RL)mv();else box.scrollTop=S2[i].offsetTop-box.clientHeight/3;hint(text[i])}
-S2[0].className='cur';showPg();mv();hint(text[0]);document.addEventListener('keydown',key);return{stop,pause(){if(!t0)return false;if(ps){pt+=Date.now()-ps;ps=0}else ps=Date.now();return !!ps}}}
-function run(c){CL&&CL();cancelAnimationFrame(BGR);document.querySelectorAll('#nav a').forEach(a=>a.classList.remove('on'));crumb(c.crumbs);const text=c.gen(),tl=c.tiles&&!MN();
-H(V,'<h1>'+c.title+'</h1><p class=sub>'+(c.info||'Start typing to begin the timer.')+'</p>'+STRIP+'<div class=lay><div class=mn><div class="tb'+(tl?' tl':'')+(MN()?' rail':'')+'" id=box></div><p id=fg class=fg></p>'+(S.kb?VK(c.tiles||MN()):'')+'</div>'+(tl?PANEL:'')+'</div>');
+const w=text[i];ks++;if(e.key!==w){bad++;cb=0;set('cb',0);S2[i].className='bad';box.classList.remove('shk');void box.offsetWidth;box.classList.add('shk');miss[w]=(miss[w]||0)+1;sfx('e');const f=$('#fg');if(f)f.textContent='Wrong key \u2013 press "'+(w===' '?'Space':w)+'" to continue';return}
+ok++;cb++;if(cb>mx)mx=cb;set('cb',cb);S2[i].className='ok';sfx('k');
+i++;if(i>=text.length)return fin();S2[i].className='cur';box.scrollTop=S2[i].offsetTop-box.clientHeight/3;hint(text[i])}
+S2[0].className='cur';hint(text[0]);document.addEventListener('keydown',key);return{stop,pause(){if(!t0)return false;if(ps){pt+=Date.now()-ps;ps=0}else ps=Date.now();return !!ps}}}
+function run(c){CL&&CL();document.body.classList.add('hm');document.querySelectorAll('#nav a').forEach(a=>a.classList.remove('on'));crumb(c.crumbs);const text=c.gen();
+H(V,'<h1>'+c.title+'</h1><p class=sub>'+(c.info||'Start typing to begin the timer.')+'</p>'+STRIP+'<div class=lay><div class=mn><div class="tb'+(c.tiles?' tl':'')+'" id=box></div><p id=fg class=fg></p>'+(S.kb?VK():'')+'</div>'+(c.tiles?PANEL:'')+'</div>');
 H(A,'');btn(A,'Restart',()=>run(c));btn(A,'Exit',c.back||(()=>go('home')));
-if(tl){const ks=new Set([...text].map(ch=>SH[ch]||ch.toLowerCase()));if([...text].some(ch=>SH[ch]||ch!==ch.toLowerCase()))ks.add('shift');document.querySelectorAll('.k').forEach(k=>{if(!ks.has(k.dataset.k))k.classList.add('dim')})}
-const TY=Typer($('#box'),text,{bs:S.bs,time:c.time,tiles:tl,rail:MN(),onTick:(i,n)=>{const k=Math.floor(10*i/n);document.querySelectorAll('.pb2 i').forEach((b,j)=>b.classList.toggle('on',j<k))},onDone:r=>{const pv=R.filter(x=>x.name===c.name).map(x=>x.wpm),best=pv.length?Math.max(...pv):null;
-const rec=Object.assign({ts:Date.now(),kind:c.kind,name:c.name},r);delete rec.hist;R.push(rec);R=R.slice(-600);LS.s('res',R);c.after&&c.after(r);const un=LS.g('ach',[]),nw=ACH().filter(a=>a[3]).map(a=>a[1]),nu=nw.filter(n=>!un.includes(n));if(nu.length){LS.s('ach',nw);setTimeout(()=>toast('\u{1F3C6} Achievement unlocked: '+nu[0]),900)}chip();const stn=r.acc>=97&&r.wpm>=25?3:r.acc>=90?2:r.acc>=80?1:0;
-H(V,'<h1>'+c.title+' \u2013 results</h1><div class=stars>'+(s=>'\u2605'.repeat(s)+'<s>'+'\u2605'.repeat(3-s)+'</s>')(stn)+'</div><div class=grid>'+[[Math.round(r.wpm),'Net WPM'],[Math.round(r.gross),'Gross WPM'],[r.acc.toFixed(1)+'%','Accuracy'],[r.errs,'Errors'],[T(r.secs),'Time'],[r.combo||0,'Best combo']].map(stc).join('')+'</div><div class=two><div class=box><h2>Error analysis</h2><div class=in>'+(best==null?'First attempt at this exercise.':r.wpm>best?'New record! Previous best: '+Math.round(best)+' WPM.':'Your best here: '+Math.round(best)+' WPM.')+'<br>Most missed keys: '+(wk(r.miss)||'none')+'<br>Correct keystrokes: '+(r.chars-r.errs)+' of '+r.chars+'<br><small>Net WPM = correct characters \u00F7 5 per minute. Gross = all keystrokes \u00F7 5 per minute.</small></div></div><div class=box><h2>Recent speed (WPM)</h2><div class=in>'+bars(R.slice(-12).map(x=>x.wpm))+'</div></div></div><div class=box style="margin-top:10px"><h2>Speed during this exercise (WPM)</h2><div class=in>'+line(r.hist||[])+'</div></div>');
-cnt();if(S.fx&&!MN()&&(stn===3||(best!=null&&r.wpm>best)))confetti();H(A,'');btn(A,'Try again',()=>run(c),'p');(c.extra||[]).forEach(x=>btn(A,x[0],x[1]));btn(A,'Share result',()=>share(r));btn(A,'Exit',c.back||(()=>go('home')))}});CL=TY.stop;const pz=$('#pz');if(pz){pz.onclick=()=>{pz.textContent=TY.pause()?'Resume':'Pause'};$('#cn').onclick=c.back||(()=>go('home'))}}
+if(c.tiles){const ks=new Set([...text].map(ch=>SH[ch]||ch.toLowerCase()));if([...text].some(ch=>SH[ch]||ch!==ch.toLowerCase()))ks.add('shift');document.querySelectorAll('.k').forEach(k=>{if(!ks.has(k.dataset.k))k.classList.add('dim')})}
+const TY=Typer($('#box'),text,{bs:S.bs,time:c.time,tiles:c.tiles,onTick:(i,n)=>{const k=Math.floor(10*i/n);document.querySelectorAll('.pb2 i').forEach((b,j)=>b.classList.toggle('on',j<k))},onDone:r=>{const pv=R.filter(x=>x.name===c.name).map(x=>x.wpm),best=pv.length?Math.max(...pv):null;
+R.push(Object.assign({ts:Date.now(),kind:c.kind,name:c.name},r));R=R.slice(-600);LS.s('res',R);c.after&&c.after(r);
+H(V,'<h1>'+c.title+' \u2013 results</h1><div class=stars>'+(s=>'\u2605'.repeat(s)+'<s>'+'\u2605'.repeat(3-s)+'</s>')(r.acc>=97&&r.wpm>=25?3:r.acc>=90?2:r.acc>=80?1:0)+'</div><div class=grid>'+[[Math.round(r.wpm),'Net WPM'],[Math.round(r.gross),'Gross WPM'],[r.acc.toFixed(1)+'%','Accuracy'],[r.errs,'Errors'],[T(r.secs),'Time'],[r.combo||0,'Best combo']].map(stc).join('')+'</div><div class=two><div class=box><h2>Error analysis</h2><div class=in>'+(best==null?'First attempt at this exercise.':r.wpm>best?'New record! Previous best: '+Math.round(best)+' WPM.':'Your best here: '+Math.round(best)+' WPM.')+'<br>Most missed keys: '+(wk(r.miss)||'none')+'<br>Correct keystrokes: '+(r.chars-r.errs)+' of '+r.chars+'<br><small>Net WPM = correct characters \u00F7 5 per minute. Gross = all keystrokes \u00F7 5 per minute.</small></div></div><div class=box><h2>Recent speed (WPM)</h2><div class=in>'+bars(R.slice(-12).map(x=>x.wpm))+'</div></div></div>');
+H(A,'');btn(A,'Try again',()=>run(c),'p');(c.extra||[]).forEach(x=>btn(A,x[0],x[1]));btn(A,'Share result',()=>share(r));btn(A,'Exit',c.back||(()=>go('home')))}});CL=TY.stop;const pz=$('#pz');if(pz){pz.onclick=()=>{pz.textContent=TY.pause()?'Resume':'Pause'};$('#cn').onclick=c.back||(()=>go('home'))}}
 // pages
 const P={},NV=[['home','Home','\u2302'],['course','Touch Typing Course','\u2328'],['tests','Typing Tests','\u23F1'],['speed','Speed Building','\u26A1'],['review','Review','\u21BA'],['games','Typing Games','\u25B6'],['practice','Personal Practice','\u270E'],['stats','Statistics','\u25A6'],['settings','Settings','\u2699']];
 H($('#nav'),NV.map((n,i)=>'<a href="#'+n[0]+'" data-id='+n[0]+' title="Alt+'+(i+1)+'"><i>'+n[2]+'</i><span>'+n[1]+'</span></a>').join(''));
-$('#thb').onclick=()=>{S.th=MN()?'neon':'min';LS.s('set',S);applyTheme();route()};
 $('#nav').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(a.dataset.id)}};
 const go=id=>{if(location.hash==='#'+id)route();else location.hash=id},crumb=a=>{H($('#cr'),['Titan',...a].map(x=>'<span>'+x+'</span>').join(''));$('#pg').textContent=a[a.length-1];document.title=a[a.length-1]+' \u00B7 Titan Typing Master'};
-function route(){CL&&CL();CL=null;cancelAnimationFrame(BGR);V.onclick=V.onchange=null;const id=P[location.hash.slice(1)]?location.hash.slice(1):'home',n=NV.find(x=>x[0]===id);
-document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.id===id));crumb([n[1]]);H(A,'');P[id]();V.scrollTop=0;chip()}
+function route(){CL&&CL();CL=null;V.onclick=V.onchange=null;const id=P[location.hash.slice(1)]?location.hash.slice(1):'home',n=NV.find(x=>x[0]===id);
+document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.id===id));crumb([n[1]]);H(A,'');P[id]();V.scrollTop=0}
 function lesson(ci,li){const l=CR[ci][1][li];run({title:'Course '+(ci+1)+': '+l[0],crumbs:['Touch Typing Course',CR[ci][0],l[0]],info:l[2],gen:l[1],kind:'lesson',tiles:ci<7,name:'L'+ci+'.'+li+' '+l[0],back:()=>go('course'),
 after:r=>{if(r.acc>=80){const k=ci+'.'+li,p=PG[k]||{acc:0,wpm:0};PG[k]={acc:Math.max(r.acc,p.acc),wpm:Math.max(r.wpm,p.wpm)};LS.s('prog',PG)}},
 extra:[['Next lesson',()=>li+1<CR[ci][1].length?lesson(ci,li+1):ci+1<CR.length?lesson(ci+1,0):go('course')],['Practise difficult keys',weakRun]]})}
@@ -373,13 +486,13 @@ function weakRun(){const m=agg().slice(0,6).map(x=>x[0]).filter(x=>x!==' ');if(!
 run({title:'Weak-key practice ('+m.join(' ')+')',crumbs:['Speed Building','Weak keys'],kind:'weak',name:'Weak keys',gen:()=>{const p=W.concat(DW).filter(w=>m.some(k=>w.includes(k)));return(p.length>4?rep(()=>rnd(p),36):drill(m.join(''),30,4))},back:()=>go('speed')})}
 P.home=()=>{const n=R.length,sum=f=>R.reduce((s,x)=>s+(x[f]||0),0),f=(x,u)=>x==null?'\u2014':Math.round(x)+u,all=CR.reduce((s,c)=>s+c[1].length,0),done=Object.keys(PG).length,pct=Math.round(100*done/all),C=2*Math.PI*52;let nx=null;CR.forEach((c,ci)=>c[1].forEach((l,li)=>{if(!nx&&!PG[ci+'.'+li])nx=[ci,li]}));
 const ds=new Set(R.map(r=>new Date(r.ts).toDateString()));let st=0,d=new Date();if(!ds.has(d.toDateString()))d.setDate(d.getDate()-1);while(ds.has(d.toDateString())){st++;d.setDate(d.getDate()-1)}
-const xp0=xp(),lv0=lvl(xp0),ac0=ACH(),hr=new Date().getHours(),gr=hr<12?'Good morning':hr<18?'Good afternoon':'Good evening',wl=[],wv=[];
+const hr=new Date().getHours(),gr=hr<12?'Good morning':hr<18?'Good afternoon':'Good evening',wl=[],wv=[];
 for(let i=6;i>=0;i--){const x=new Date(Date.now()-i*864e5);wl.push(x.toLocaleDateString([],{weekday:'short'}));wv.push(R.filter(r=>new Date(r.ts).toDateString()===x.toDateString()).reduce((s,r)=>s+r.secs,0)/60)}
 H(V,'<div class=by>\u2726 Created by <b>rayanparray</b></div><section class=hero><div class=ht><small class=eb>TITAN TYPING MASTER</small><h1 class=hh>'+gr+(NM?', '+esc(NM):'')+'</h1><p class=hp>'+(nx?'Up next: <b>'+CR[nx[0]][1][nx[1]][0]+'</b> \u00B7 Course '+(nx[0]+1)+' \u2013 '+CR[nx[0]][0]:'You finished every lesson. Time to chase speed.')+'</p><button class=cta id=hc>Continue course \u25B8</button><button class=gh data-go=tests>1-minute test</button></div><div class=rg><svg viewBox="0 0 120 120"><circle cx=60 cy=60 r=52 class=rb /><circle cx=60 cy=60 r=52 class=rf style="stroke-dasharray:'+C+';--o:'+C*(1-pct/100)+'" /></svg><div class=rt><b>'+pct+'%</b><small>'+done+' of '+all+' lessons</small></div></div></section>'
-+'<div class=tiles>'+[[f(n?R[n-1].wpm:null,''),'WPM \u00B7 latest'],[f(n?Math.max(...R.map(x=>x.wpm)):null,''),'WPM \u00B7 best'],[f(n?sum('acc')/n:null,'%'),'Accuracy'],[n?Math.round(sum('secs')/60)+'m':'\u2014','Practice time'],[st+(st==1?' day':' days'),'Streak'],[n?(b=>b>=70?'TITAN':b>=50?'Commander':b>=35?'Pilot':b>=20?'Cadet':'Rookie')(Math.max(...R.map(x=>x.wpm))):'Unranked','Rank'],['LV '+lv0,'Level \u00B7 '+(xp0-150*(lv0-1)**2)+'/'+(150*lv0*lv0-150*(lv0-1)**2)+' XP']].map(x=>'<div class=gl><b class=tb2>'+x[0]+'</b><small>'+x[1]+'</small></div>').join('')+'</div>'
-+'<div class=gl style="margin-bottom:14px"><h3>Achievements \u00B7 '+ac0.filter(a=>a[3]).length+'/'+ac0.length+'</h3><div class=ach>'+ac0.map(a=>'<div class="bd'+(a[3]?' on':'')+'" title="'+a[2]+'"><span>'+a[0]+'</span><b>'+a[1]+'</b><small>'+a[2]+'</small></div>').join('')+'</div></div>'+'<div class=cols><div class=gl><h3>This week (minutes per day)</h3>'+bars(wv,wl)+'</div><div class=gl><h3>Recent results</h3>'+(n?R.slice(-5).reverse().map(x=>'<div class=rr><span>'+esc(x.name)+'</span><b>'+Math.round(x.wpm)+' WPM</b><i class="pl '+(x.acc>=95?'g':x.acc>=85?'y':'r')+'">'+Math.round(x.acc)+'%</i></div>').join(''):'<p class=emp>Your results will appear here after your first lesson.</p>')+'</div></div>'
++'<div class=tiles>'+[[f(n?R[n-1].wpm:null,''),'WPM \u00B7 latest'],[f(n?Math.max(...R.map(x=>x.wpm)):null,''),'WPM \u00B7 best'],[f(n?sum('acc')/n:null,'%'),'Accuracy'],[n?Math.round(sum('secs')/60)+'m':'\u2014','Practice time'],[st+(st==1?' day':' days'),'Streak'],[n?(b=>b>=70?'TITAN':b>=50?'Commander':b>=35?'Pilot':b>=20?'Cadet':'Rookie')(Math.max(...R.map(x=>x.wpm))):'Unranked','Rank']].map(x=>'<div class=gl><b class=tb2>'+x[0]+'</b><small>'+x[1]+'</small></div>').join('')+'</div>'
++'<div class=cols><div class=gl><h3>This week (minutes per day)</h3>'+bars(wv,wl)+'</div><div class=gl><h3>Recent results</h3>'+(n?R.slice(-5).reverse().map(x=>'<div class=rr><span>'+esc(x.name)+'</span><b>'+Math.round(x.wpm)+' WPM</b><i class="pl '+(x.acc>=95?'g':x.acc>=85?'y':'r')+'">'+Math.round(x.acc)+'%</i></div>').join(''):'<p class=emp>Your results will appear here after your first lesson.</p>')+'</div></div>'
 +'<div class=quick>'+[['course','\u2328','Touch typing course','Structured lessons from the home row up'],['tests','\u23F1','Typing tests','1\u201310 minute timed tests'],['speed','\u26A1','Speed building','Drills from your weak keys'],['games','\u25B6','Typing games','Falling Words and Speed Race']].map(q=>'<div class="gl qc" data-go='+q[0]+'><span>'+q[1]+'</span><b>'+q[2]+'</b><small>'+q[3]+'</small></div>').join('')+'</div>');
-V.onclick=e=>{const g=e.target.closest('[data-go]');if(g)return go(g.dataset.go);if(e.target.id==='hc')nx?lesson(nx[0],nx[1]):go('course')};constel()};
+V.onclick=e=>{const g=e.target.closest('[data-go]');if(g)return go(g.dataset.go);if(e.target.id==='hc')nx?lesson(nx[0],nx[1]):go('course')}};
 P.course=()=>{H(V,'<h1>Touch Typing Course</h1><p class=sub>Finish each lesson with 80% accuracy to mark it complete (\u2713).</p>'+CR.map((c,ci)=>'<div class=box style="margin-bottom:8px"><h2>Course '+(ci+1)+' \u2013 '+c[0]+'</h2><div class=in>'+c[1].map((l,li)=>'<button data-c='+ci+' data-l='+li+'>'+(PG[ci+'.'+li]?'\u2713 ':'')+l[0]+'</button>').join('')+'</div></div>').join(''));
 V.onclick=e=>{const b=e.target.closest('button[data-c]');if(b)lesson(+b.dataset.c,+b.dataset.l)}};
 const TG=(cat,m,cu)=>{const n=Math.min(900,m*90);return cat==='Words'?rep(()=>rnd(W),n):cat==='Sentences'?rep(()=>rnd(SN),n/9|0):cat==='Paragraphs'?rep(()=>rnd(SN),n/9|0):cat==='Numbers'?rep(()=>''+(Math.random()*99999|0),n/1.5|0):cat==='Mixed'?rep(()=>{const r=Math.random();return r<.15?''+num():r<.3?rnd(W)+rnd([',','.','!','?',';']):rnd(W)},n):cu};
@@ -400,8 +513,8 @@ for(let i=6;i>=0;i--){const x=new Date(Date.now()-i*864e5);wl.push(x.toLocaleDat
 for(let i=5;i>=0;i--){const x=new Date(d.getFullYear(),d.getMonth()-i,1),f=R.filter(r=>{const q=new Date(r.ts);return q.getFullYear()===x.getFullYear()&&q.getMonth()===x.getMonth()});ml.push(x.toLocaleDateString([],{month:'short'}));mv.push(f.length?f.reduce((s,r)=>s+r.wpm,0)/f.length:0)}
 H(V,'<h1>Statistics</h1><div class=grid>'+[[Math.round(av('wpm')),'Average WPM'],[Math.round(Math.max(...R.map(x=>x.wpm))),'Highest WPM'],[av('acc').toFixed(1)+'%','Average accuracy'],[Math.round(R.reduce((s,x)=>s+x.secs,0)/60)+' min','Practice time'],[Object.keys(PG).length,'Lessons completed'],[R.reduce((s,x)=>s+x.chars,0),'Characters typed']].map(stc).join('')+'</div><div class=two><div class=box><h2>Net WPM, last 20 results</h2><div class=in>'+bars(R.slice(-20).map(x=>x.wpm))+'</div></div><div class=box><h2>Most mistyped keys</h2><div class=in>'+(agg().length?'<table>'+agg().slice(0,8).map(x=>'<tr><td>'+(x[0]===' '?'Space':esc(x[0]))+'</td><td>'+x[1]+' errors</td></tr>').join('')+'</table>':'<p class=empty>None yet</p>')+'</div></div></div><div class=two style="margin-top:10px"><div class=box><h2>Weekly practice (minutes per day)</h2><div class=in>'+bars(wv,wl)+'</div></div><div class=box><h2>Monthly average WPM</h2><div class=in>'+bars(mv,ml)+'</div></div></div>')};
 P.settings=()=>{const o=[['bs','Allow Backspace to correct errors'],['kb','Show on-screen keyboard'],['sk','Keypress sound'],['se','Error sound'],['sc','Completion sound'],['fx','Visual effects (turn off if the app feels slow)']];
-H(V,'<h1>Settings</h1><div class=box><h2>Profile</h2><div class=in>Name: <input id=nm maxlength=24 value="'+esc(NM)+'"> <button id=sn>Save</button></div></div><div class=box style="margin-top:10px"><h2>Preferences</h2><div class=in>'+o.map(x=>'<label><input type=checkbox data-s='+x[0]+(S[x[0]]?' checked':'')+'> '+x[1]+'</label><br>').join('')+'<br>Theme: <select id=th><option value=neon>Neon<option value=min>Minimal</select> &nbsp; Key sound style: <select id=sd><option value=click>Click<option value=soft>Soft<option value=retro>Retro</select></div></div><div class=box style="margin-top:10px"><h2>Backup</h2><div class=in><textarea id=bk rows=5 style="width:100%"></textarea><br><button id=ex>Export progress</button><button id=im>Import progress</button><button id=rs>Erase all data</button> <span id=bm></span></div></div><div class=box style="margin-top:10px"><h2>About</h2><div class=in><b>Titan Typing Master</b> v1.0 \u00B7 created by <b>rayanparray</b><br>Everything runs on your device and works offline. Your progress is stored locally and never uploaded.<br><br><b>Shortcuts:</b> Alt+1\u20139 switch pages \u00B7 Backspace corrects (if enabled) \u00B7 Esc pauses Falling Words.<br><b>Tips:</b> keep your fingers on the home row, watch the screen not the keys, and aim for accuracy before speed.</div></div>');
-V.onchange=e=>{const k=e.target.dataset.s;if(k){S[k]=e.target.checked;LS.s('set',S);document.body.classList.toggle('lite',!S.fx)}};$('#th').value=S.th||'neon';$('#th').onchange=e=>{S.th=e.target.value;LS.s('set',S);applyTheme();route()};$('#sd').value=S.snd||'click';$('#sd').onchange=e=>{S.snd=e.target.value;LS.s('set',S);sfx('k')};const m=t=>$('#bm').textContent=t;
+H(V,'<h1>Settings</h1><div class=box><h2>Profile</h2><div class=in>Name: <input id=nm maxlength=24 value="'+esc(NM)+'"> <button id=sn>Save</button></div></div><div class=box style="margin-top:10px"><h2>Preferences</h2><div class=in>'+o.map(x=>'<label><input type=checkbox data-s='+x[0]+(S[x[0]]?' checked':'')+'> '+x[1]+'</label><br>').join('')+'</div></div><div class=box style="margin-top:10px"><h2>Backup</h2><div class=in><textarea id=bk rows=5 style="width:100%"></textarea><br><button id=ex>Export progress</button><button id=im>Import progress</button><button id=rs>Erase all data</button> <span id=bm></span></div></div><div class=box style="margin-top:10px"><h2>About</h2><div class=in><b>Titan Typing Master</b> v1.0 \u00B7 created by <b>rayanparray</b><br>Everything runs on your device and works offline. Your progress is stored locally and never uploaded.<br><br><b>Shortcuts:</b> Alt+1\u20139 switch pages \u00B7 Backspace corrects (if enabled) \u00B7 Esc pauses Falling Words.<br><b>Tips:</b> keep your fingers on the home row, watch the screen not the keys, and aim for accuracy before speed.</div></div>');
+V.onchange=e=>{const k=e.target.dataset.s;if(k){S[k]=e.target.checked;LS.s('set',S);document.body.classList.toggle('lite',!S.fx)}};const m=t=>$('#bm').textContent=t;
 $('#ex').onclick=()=>{$('#bk').value=JSON.stringify({res:R,prog:PG,set:S,games:LS.g('games',[])});m('Copy this text and keep it safe.')};
 $('#im').onclick=()=>{try{const d=JSON.parse($('#bk').value);R=d.res||[];PG=d.prog||{};S=Object.assign(S,d.set||{});LS.s('res',R);LS.s('prog',PG);LS.s('set',S);LS.s('games',d.games||[]);m('Imported.')}catch(e){m('That text is not valid backup data.')}};
 $('#sn').onclick=()=>{NM=$('#nm').value.trim().slice(0,24);LS.s('name',NM);toast('Saved')};let c=0;$('#rs').onclick=()=>{if(!c++)return $('#rs').textContent='Click again to confirm';R=[];PG={};LS.s('res',R);LS.s('prog',PG);LS.s('games',[]);$('#rs').textContent='Erased';c=0}};
@@ -424,8 +537,326 @@ function key(e){if(over)return;if(e.key==='Escape'){pause=!pause;$('#ps').textCo
 if(m.w===buf){m.d.remove();ws=ws.filter(o=>o!==m);score+=buf.length*lvl;n++;if(n%8===0)lvl++;buf='';hud()}paint()}
 document.addEventListener('keydown',key);CL=stop;raf=requestAnimationFrame(loop)}
 function race(){CL&&CL();crumb(['Typing Games','Speed Race']);const text=rep(()=>rnd(SN),4),bots=[['Rookie',22],['Ace',38]];
-H(V,'<h1>Speed Race</h1><p class=sub>Finish the passage ahead of the computer racers.</p>'+['You'].concat(bots.map(b=>b[0]+' ('+b[1]+' WPM)')).map((x,i)=>'<div class=lane><span>'+x+'</span><div class=bar><i id=l'+i+' style="width:0"></i></div></div>').join('')+'<div class="tb'+(MN()?' rail':'')+'" id=box></div><p id=fg class=fg></p>'+(S.kb?VK(MN()):''));H(A,'');btn(A,'Restart',race);btn(A,'Exit',()=>go('games'));
-CL=Typer($('#box'),text,{bs:true,rail:MN(),onTick:(i,n,r)=>{$('#l0').style.width=100*i/n+'%';bots.forEach((b,k)=>$('#l'+(k+1)).style.width=Math.min(100,r.secs*b[1]*5/n*100)+'%')},onDone:r=>{const pl=1+bots.filter(b=>r.secs*b[1]*5>=text.length).length,sc=Math.max(0,Math.round(r.wpm*r.acc/100*(4-pl)));
+H(V,'<h1>Speed Race</h1><p class=sub>Finish the passage ahead of the computer racers.</p>'+['You'].concat(bots.map(b=>b[0]+' ('+b[1]+' WPM)')).map((x,i)=>'<div class=lane><span>'+x+'</span><div class=bar><i id=l'+i+' style="width:0"></i></div></div>').join('')+'<div class=tb id=box></div><p id=fg class=fg></p>'+(S.kb?VK():''));H(A,'');btn(A,'Restart',race);btn(A,'Exit',()=>go('games'));
+CL=Typer($('#box'),text,{bs:true,onTick:(i,n,r)=>{$('#l0').style.width=100*i/n+'%';bots.forEach((b,k)=>$('#l'+(k+1)).style.width=Math.min(100,r.secs*b[1]*5/n*100)+'%')},onDone:r=>{const pl=1+bots.filter(b=>r.secs*b[1]*5>=text.length).length,sc=Math.max(0,Math.round(r.wpm*r.acc/100*(4-pl)));
 endScreen(pl===1?'You won the race!':'Finished in place '+pl,[[pl+' of 3','Place'],[Math.round(r.wpm),'Net WPM'],[Math.round(r.acc)+'%','Accuracy'],[sc,'Score']],race,'race',sc)}}).stop}
-applyTheme();addEventListener('hashchange',route);route();if(!NM)welcome();
-</script></body></html>
+document.body.classList.toggle('lite',!S.fx);addEventListener('hashchange',route);route();if(!NM)welcome();
+/* TITAN OFFLINE UPGRADE PACK — no accounts, servers or network required. */
+(()=>{
+  const todayKey=()=>new Date().toISOString().slice(0,10);
+  const dailyText=()=>{const day=Math.floor(Date.now()/86400000);let x=(day*2654435761)>>>0;const pick=()=>{x=(x*1664525+1013904223)>>>0;return SN[x%SN.length]};return Array.from({length:7},pick).join(' ')};
+  const dailyDone=()=>LS.g('daily_done','');
+  const bestWpm=()=>R.length?Math.max(...R.map(x=>Number(x.wpm)||0)):0;
+  const earned=()=>{
+    const a=[]; const add=(id,name,desc,ok)=>a.push({id,name,desc,ok});
+    add('first','First Steps','Complete your first typing session.',R.length>=1);
+    add('ten','Getting Serious','Complete 10 typing sessions.',R.length>=10);
+    add('century','Century Club','Reach 100 net WPM in a saved result.',bestWpm()>=100);
+    add('accuracy','Precision Pilot','Reach 98% accuracy in a saved result.',R.some(x=>x.acc>=98));
+    add('marathon','Practice Marathon','Accumulate 60 minutes of practice.',R.reduce((s,x)=>s+(+x.secs||0),0)>=3600);
+    add('student','Course Explorer','Complete 10 course lessons.',Object.keys(PG).length>=10);
+    add('daily','Daily Discipline','Complete today’s daily challenge.',dailyDone()===todayKey());
+    add('games','Game Player','Play 10 typing games.',GM().length>=10);
+    return a;
+  };
+  const addNav=(id,label,ico)=>{
+    if(NV.some(x=>x[0]===id))return;
+    NV.push([id,label,ico]);
+    const a=document.createElement('a');a.href='#'+id;a.dataset.id=id;a.title=label;
+    a.innerHTML='<i>'+ico+'</i><span>'+label+'</span>';
+    $('#nav').appendChild(a);
+  };
+  addNav('daily','Daily Challenge','✦');
+  addNav('achievements','Achievements','★');
+  P.daily=()=>{
+    const done=dailyDone()===todayKey();
+    H(V,'<h1>Daily Challenge</h1><p class=sub>One fresh offline challenge each day. Your attempt is saved on this device.</p><div class="box"><h2>Today’s mission</h2><div class=in><div class=strip><span>Target <b>95% accuracy</b></span><span>Time <b>60 seconds</b></span><span>Status <b>'+(done?'Completed ✓':'Ready')+'</b></span></div><p>Type the passage accurately. Aim for at least 95% accuracy.</p><div class=tb style="height:auto;min-height:90px;white-space:normal">'+esc(dailyText())+'</div><br><button class=p id=dailyStart '+(done?'disabled':'')+'>'+(done?'Completed today':'Start daily challenge')+'</button></div></div>');
+    const b=$('#dailyStart');if(b)b.onclick=()=>run({title:'Daily Challenge',crumbs:['Daily Challenge'],time:60,kind:'daily',name:'Daily challenge',gen:()=>dailyText(),back:()=>go('daily'),after:r=>{if(r.acc>=95){LS.s('daily_done',todayKey());toast('Daily challenge completed!');}else toast('Good attempt! Try again for 95% accuracy.');}});
+  };
+  P.achievements=()=>{
+    const a=earned(),count=a.filter(x=>x.ok).length;
+    H(V,'<h1>Achievements</h1><p class=sub>'+count+' of '+a.length+' achievements unlocked. Keep practising to collect them all.</p><div class=grid>'+a.map(x=>'<div class=box><h2>'+(x.ok?'✓ UNLOCKED':'🔒 LOCKED')+'</h2><div class=in><b style="font-size:17px">'+x.name+'</b><p>'+x.desc+'</p><span class="pl '+(x.ok?'g':'y')+'">'+(x.ok?'Earned':'Not yet')+'</span></div></div>').join('')+'</div>');
+  };
+  // Extend the home dashboard with a compact offline progress panel.
+  const oldHome=P.home;
+  P.home=()=>{oldHome();const panel=document.createElement('section');panel.className='gl';panel.style.marginTop='14px';const a=earned();panel.innerHTML='<h3>OFFLINE PROGRESS</h3><div class=rr><span>Achievements unlocked</span><b>'+a.filter(x=>x.ok).length+'/'+a.length+'</b></div><div class=rr><span>Daily challenge</span><b>'+(dailyDone()===todayKey()?'Completed':'Available')+'</b></div><div class=rr><span>Personal best</span><b>'+Math.round(bestWpm())+' WPM</b></div><p><button data-go="daily">Daily challenge</button> <button data-go="achievements">View achievements</button></p>';V.appendChild(panel);};
+  // Add a safer, explicit backup reminder to the existing settings page.
+  const oldSettings=P.settings;
+  P.settings=()=>{oldSettings();const note=document.createElement('p');note.className='sub';note.textContent='Offline upgrade: daily challenge and achievement progress are stored only in this browser. Use Export progress regularly to keep a backup.';V.appendChild(note);};
+})();
+
+</script>
+<style>
+/* TITAN V2 visual themes */
+body.titan-ocean #view{background:radial-gradient(900px 450px at 0 0,#164e63aa,transparent),#071923;color:#e6fbff}
+body.titan-ocean .side{background:#082b38}body.titan-ocean .side a{color:#c9f5ff}body.titan-ocean .side a.on{background:#14566a;color:#fff}
+body.titan-forest #view{background:radial-gradient(900px 450px at 0 0,#14532d99,transparent),#071b12;color:#e6ffe9}
+body.titan-forest .side{background:#092719}body.titan-forest .side a{color:#d0f5d7}body.titan-forest .side a.on{background:#14532d;color:#fff}
+body.titan-rose #view{background:radial-gradient(900px 450px at 0 0,#83184399,transparent),#1b0b18;color:#ffe8f2}
+body.titan-rose .side{background:#2a1024}body.titan-rose .side a{color:#ffe0ed}body.titan-rose .side a.on{background:#6b1747;color:#fff}
+body.titan-ocean .gl,body.titan-forest .gl,body.titan-rose .gl{background:#ffffff10;border-color:#ffffff24}
+body.titan-ocean h1,body.titan-forest h1,body.titan-rose h1{color:#fff}
+body.titan-ocean .sub,body.titan-forest .sub,body.titan-rose .sub{color:#b7dce6}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.cal div{padding:9px 2px;text-align:center;border:1px solid #ffffff25;border-radius:8px;background:#ffffff0b;font-size:12px}.cal .active{background:#176b43;border-color:#45d483;color:white}.cal .today{outline:2px solid #f5c542}.cal .head{background:#ffffff18;font-weight:bold}
+.titan-card{background:#ffffff0d;border:1px solid #ffffff22;border-radius:14px;padding:14px;margin:10px 0}
+.titan-meter{height:10px;border-radius:9px;background:#ffffff1b;overflow:hidden}.titan-meter i{display:block;height:100%;background:linear-gradient(90deg,#48d6a1,#718cff)}
+.titan-form input,.titan-form select,.titan-form textarea{max-width:100%;padding:8px;border-radius:7px;border:1px solid #8093b5;margin:4px}
+@media(max-width:600px){.cal{gap:3px}.cal div{padding:7px 1px;font-size:10px}}
+</style>
+<script>
+/* TITAN V2 — six offline feature upgrades */
+(()=>{
+  const add=(id,label,ico)=>{
+    if(NV.some(x=>x[0]===id))return;
+    NV.push([id,label,ico]);
+    const a=document.createElement('a');a.href='#'+id;a.dataset.id=id;a.title=label;
+    a.innerHTML='<i>'+ico+'</i><span>'+label+'</span>';$('#nav').appendChild(a);
+  };
+  add('coach','Smart Coach','◎');add('calendar','Practice Calendar','▦');
+  add('custom','Custom Test','✎');add('analytics','Advanced Analytics','▥');
+  add('weakkeys','Weak-Key Lab','⌁');
+
+  const dayKey=d=>{const x=new Date(d);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
+  const totalSecs=()=>R.reduce((s,r)=>s+(+r.secs||0),0);
+  const topMiss=()=>agg().filter(x=>x[0]!==' '&&x[0].length===1).slice(0,8);
+  const theme=LS.g('titan_theme','midnight');
+  const themes=['midnight','ocean','forest','rose'];
+  function applyTheme(t){
+    themes.forEach(x=>document.body.classList.remove('titan-'+x));
+    if(t!=='midnight')document.body.classList.add('titan-'+t);
+    LS.s('titan_theme',t);
+  }
+  applyTheme(theme);
+
+  P.coach=()=>{
+    const m=topMiss(),minutes=Math.round(totalSecs()/60),avg=R.length?R.reduce((s,x)=>s+(+x.wpm||0),0)/R.length:0;
+    const keys=m.map(x=>x[0].toLowerCase()).filter((x,i,a)=>a.indexOf(x)===i).join('');
+    const advice=m.length?'Your most-missed keys are '+m.slice(0,4).map(x=>(x[0]===' '?'Space':x[0])+' ('+x[1]+')').join(', ')+'. Practise them slowly before trying to increase speed.':'Complete a few typing sessions first. Your error patterns will appear here.';
+    H(V,'<h1>Smart Typing Coach</h1><p class=sub>Personalised feedback calculated locally from your saved results.</p><div class=titan-card><h2>Coach report</h2><p>'+esc(advice)+'</p><div class=grid>'+[[Math.round(avg)+' WPM','Average speed'],[R.length,'Sessions analysed'],[minutes+' min','Practice time'],[m.length?m[0][0]:'—','Most-missed key']].map(stc).join('')+'</div></div><div class=titan-card><h2>Frequent mistakes</h2>'+(m.length?'<table>'+m.map(x=>'<tr><td>'+esc(x[0]===' '?'Space':x[0])+'</td><td>'+x[1]+' errors</td></tr>').join('')+'</table>':'<p class=empty>No error data yet.</p>')+'</div><div class=titan-card><h2>Suggested next step</h2><p>Try a focused drill using your most-missed keys. Keep your rhythm relaxed and aim for clean keystrokes.</p><button class=p id=coachDrill '+(!keys?'disabled':'')+'>Train my weak keys</button> <button id=coachStats>View analytics</button></div>');
+    $('#coachDrill').onclick=()=>weakRun();$('#coachStats').onclick=()=>go('analytics');
+  };
+
+  P.calendar=()=>{
+    const now=new Date(),start=new Date(now.getFullYear(),now.getMonth(),1),offset=start.getDay(),days=new Date(now.getFullYear(),now.getMonth()+1,0).getDate();
+    const active={};R.forEach(r=>{const k=dayKey(r.ts);active[k]=(active[k]||0)+(+r.secs||0)});
+    const cells=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(x=>'<div class=head>'+x+'</div>');
+    for(let i=0;i<offset;i++)cells.push('<div></div>');
+    for(let d=1;d<=days;d++){const k=dayKey(new Date(now.getFullYear(),now.getMonth(),d)),mins=Math.round((active[k]||0)/60),today=d===now.getDate();cells.push('<div class="'+(mins?'active ':'')+(today?'today':'')+'" title="'+mins+' minutes">'+d+(mins?'<br>'+mins+'m':'')+'</div>')}
+    const practiced=Object.keys(active).length,monthMins=Object.entries(active).filter(([k])=>k.startsWith(dayKey(start).slice(0,7))).reduce((s,[k,v])=>s+v,0);
+    H(V,'<h1>Practice Calendar</h1><p class=sub>See your offline practice activity. Green days contain saved typing sessions.</p><div class=titan-card><h2>'+now.toLocaleDateString([],{month:'long',year:'numeric'})+'</h2><div class=cal>'+cells.join('')+'</div><p class=sub>Days practised: <b>'+practiced+'</b> · Minutes this month: <b>'+Math.round(monthMins/60)+'</b></p></div><div class=titan-card><h2>Recent activity</h2>'+[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-i);const k=dayKey(d),mins=Math.round((active[k]||0)/60);return '<div style="margin:8px 0">'+d.toLocaleDateString([],{weekday:'long',month:'short',day:'numeric'})+' — '+mins+' min<div class=titan-meter><i style="width:'+Math.min(100,mins/30*100)+'%"></i></div></div>'}).join('')+'</div>');
+  };
+
+  P.custom=()=>{
+    H(V,'<h1>Custom Test Creator</h1><p class=sub>Build a typing session that matches your practice goal.</p><div class=titan-card titan-form><label>Difficulty <select id=ctLevel><option value=easy>Beginner</option><option value=medium selected>Intermediate</option><option value=hard>Advanced</option></select></label><br><label>Duration <select id=ctTime><option value=0>No timer</option><option value=30>30 seconds</option><option value=60 selected>1 minute</option><option value=180>3 minutes</option><option value=300>5 minutes</option></select></label><br><label>Text style <select id=ctStyle><option value=sentences>Sentences</option><option value=words>Common words</option><option value=keys>Keyboard patterns</option><option value=mixed>Mixed challenge</option></select></label><br><button class=p id=ctStart>Start custom test</button></div>');
+    $('#ctStart').onclick=()=>{
+      const level=$('#ctLevel').value,time=+$ ('#ctTime').value,style=$('#ctStyle').value;
+      const count=level==='easy'?4:level==='hard'?13:8;
+      const gen=()=>style==='sentences'?rep(()=>rnd(SN),count):style==='words'?rep(()=>rnd(level==='hard'?DW:W),level==='easy'?24:38):style==='keys'?drill(level==='easy'?'asdfjkl;':level==='hard'?'qwertyuiopasdfghjklzxcvbnm1234567890':'asdfjkl;gh',34,5):rep(()=>rnd(SN)+' '+rnd(level==='hard'?DW:W),count);
+      run({title:'Custom Typing Test',crumbs:['Custom Test',level,style],kind:'custom',name:'Custom '+level+' '+style,time,gen,back:()=>go('custom')});
+    };
+  };
+
+  P.analytics=()=>{
+    const last=R.slice(-20),avg=R.length?R.reduce((s,x)=>s+(+x.wpm||0),0)/R.length:0,acc=R.length?R.reduce((s,x)=>s+(+x.acc||0),0)/R.length:0,best=R.length?Math.max(...R.map(x=>+x.wpm||0)):0;
+    const max=Math.max(1,...last.map(x=>+x.wpm||0));
+    const bars=last.map((r,i)=>'<div title="Session '+(i+1)+': '+Math.round(r.wpm)+' WPM" style="height:'+Math.max(4,(r.wpm/max)*130)+'px;flex:1;background:linear-gradient(#8c7bff,#37c9b2);border-radius:5px 5px 0 0"></div>').join('');
+    const mistakes=topMiss();
+    H(V,'<h1>Advanced Analytics</h1><p class=sub>Detailed trends from your locally stored typing history.</p><div class=grid>'+[[R.length,'Sessions'],[Math.round(avg)+' WPM','Average WPM'],[Math.round(best)+' WPM','Personal best'],[acc.toFixed(1)+'%','Average accuracy'],[Math.round(totalSecs()/60)+' min','Total practice'],[Object.keys(PG).length,'Lessons passed']].map(stc).join('')+'</div><div class=titan-card><h2>Recent WPM trend</h2>'+(last.length?'<div style="height:155px;display:flex;align-items:flex-end;gap:5px;padding:10px 0">'+bars+'</div><p class=sub>Each bar represents one of your last '+last.length+' sessions.</p>':'<p class=empty>Complete a session to create your first trend.</p>')+'</div><div class=titan-card><h2>Accuracy and errors</h2>'+(R.length?'<table><tr><th>Session</th><th>WPM</th><th>Accuracy</th><th>Errors</th></tr>'+last.slice().reverse().slice(0,10).map((r,i)=>'<tr><td>#'+(R.length-i)+'</td><td>'+Math.round(r.wpm)+'</td><td>'+Number(r.acc).toFixed(1)+'%</td><td>'+r.errs+'</td></tr>').join('')+'</table>':'<p class=empty>No sessions saved yet.</p>')+'</div><div class=titan-card><h2>Top error keys</h2>'+(mistakes.length?mistakes.map(x=>'<p>'+esc(x[0]===' '?'Space':x[0])+' — '+x[1]+' errors</p>').join(''):'<p class=empty>No mistakes recorded yet.</p>')+'</div>');
+  };
+
+  P.weakkeys=()=>{
+    const m=topMiss(),keys=m.map(x=>x[0].toLowerCase()).filter(x=>x!==' '&&/[a-z0-9]/.test(x)).join('');
+    H(V,'<h1>Weak-Key Training Lab</h1><p class=sub>Target the keys that your typing history says need more practice.</p><div class=titan-card><h2>Your training keys</h2><p>'+(keys?keys.toUpperCase().split('').join(' · '):'No weak keys identified yet. Try a few typing tests first.')+'</p><p class=sub>Based on recorded mistakes across your saved sessions.</p><button class=p id=wkAuto '+(!keys?'disabled':'')+'>Train my weakest keys</button></div><div class=titan-card><h2>Manual key selection</h2><label>Keys to practise <input id=wkKeys value="'+esc(keys||'asdfjkl;')+'" maxlength=24></label><button id=wkManual>Start drill</button></div>');
+    $('#wkAuto').onclick=()=>weakRun();
+    $('#wkManual').onclick=()=>{const k=$('#wkKeys').value.replace(/[^a-z0-9;,'./]/gi,'').toLowerCase();if(!k)return toast('Enter at least one key');run({title:'Custom key drill',crumbs:['Weak-Key Lab','Manual drill'],kind:'weak',name:'Manual weak keys',gen:()=>drill(k,36,5),back:()=>go('weakkeys')})};
+  };
+
+  // Add a theme picker and sound toggles to the existing Settings page.
+  const oldSettingsV2=P.settings;
+  P.settings=()=>{
+    oldSettingsV2();
+    const box=document.createElement('div');box.className='box';box.style.marginTop='10px';
+    box.innerHTML='<h2>V2 appearance</h2><div class=in><label>Colour theme <select id=titanTheme><option value=midnight>Midnight purple</option><option value=ocean>Deep ocean</option><option value=forest>Forest</option><option value=rose>Rose</option></select></label><p class=sub>Theme is saved on this device.</p></div>';
+    V.appendChild(box);$('#titanTheme').value=LS.g('titan_theme','midnight');$('#titanTheme').onchange=e=>applyTheme(e.target.value);
+  };
+})();
+</script>
+
+<script>
+/* TITAN ONLINE RACING — Firebase Realtime Database prototype */
+(()=>{
+ const escMP=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const cfgKey='titan_firebase_config_v1'; let db=null,auth=null,uid=null,roomRef=null,roomCode='',roomData=null,roomListener=null,typingHandler=null,raceStarted=false,typed=0,correct=0,errors=0,lastPush=0,raceText='';
+ const passage='Great typing comes from steady practice, accurate keystrokes, and a calm rhythm. Focus on the next character, keep your hands relaxed, and let your speed improve naturally.';
+ const loadScript=src=>new Promise((resolve,reject)=>{if(document.querySelector('script[src="'+src+'"]'))return resolve();const x=document.createElement('script');x.src=src;x.onload=resolve;x.onerror=()=>reject(Error('Could not load online racing library. Check your internet connection.'));document.head.appendChild(x)});
+ const readCfg=()=>{try{return JSON.parse(localStorage.getItem(cfgKey)||'null')}catch{return null}};
+ async function connect(cfg){if(!window.firebase){await loadScript('https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js');await loadScript('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js');await loadScript('https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js')};if(!firebase.apps.length)firebase.initializeApp(cfg);auth=firebase.auth();db=firebase.database();const cred=await auth.signInAnonymously();uid=cred.user.uid;return uid}
+ const setMsg=t=>{const e=document.getElementById('mpMsg');if(e)e.textContent=t};
+ const codeGen=()=>Math.random().toString(36).slice(2,8).toUpperCase();
+ const meName=()=>((document.getElementById('mpName')?.value||'Player').trim().slice(0,18)||'Player');
+ function stopRace(){if(typingHandler)document.removeEventListener('keydown',typingHandler);typingHandler=null;raceStarted=false}
+ function detach(){stopRace();if(roomRef&&roomListener)roomRef.off('value',roomListener);roomRef=null;roomListener=null;roomData=null;roomCode=''}
+ function showSetup(msg=''){detach();H(V,'<h1>TITAN Online Racing</h1><p class="sub">Race live against friends using a shared room code. Internet required.</p><div class="titan-card"><h2>1. Connect the online service</h2><p>Paste your Firebase web app configuration JSON below. This is a one-time setup on this device.</p><textarea id="mpConfig" rows="6" style="width:100%;" placeholder="{\n  &quot;apiKey&quot;: &quot;...&quot;,\n  &quot;authDomain&quot;: &quot;...&quot;,\n  &quot;databaseURL&quot;: &quot;https://YOUR-PROJECT-default-rtdb.firebaseio.com&quot;,\n  &quot;projectId&quot;: &quot;...&quot;,\n  &quot;appId&quot;: &quot;...&quot;\n}"></textarea><p><button class="p" id="mpSave">Save configuration & connect</button> <button id="mpClear">Clear saved config</button></p><small>Firebase must have Anonymous Authentication and Realtime Database enabled.</small></div><div class="titan-card"><h2>2. Your racer name</h2><input id="mpName" maxlength="18" placeholder="Choose a nickname" value="'+escMP(localStorage.getItem('titan_mp_name')||'Player')+'"></div><p id="mpMsg" class="sub">'+escMP(msg)+'</p>');
+  document.getElementById('mpSave').onclick=async()=>{try{const cfg=JSON.parse(document.getElementById('mpConfig').value);if(!cfg.apiKey||!cfg.databaseURL||!cfg.projectId)throw Error('Config needs apiKey, databaseURL and projectId.');localStorage.setItem(cfgKey,JSON.stringify(cfg));localStorage.setItem('titan_mp_name',meName());setMsg('Connecting…');await connect(cfg);lobby()}catch(e){setMsg(e.message||String(e))}};
+  document.getElementById('mpClear').onclick=()=>{localStorage.removeItem(cfgKey);setMsg('Saved configuration cleared.')};
+  const cfg=readCfg();if(cfg){document.getElementById('mpConfig').value=JSON.stringify(cfg,null,2);}
+  document.getElementById('mpName').onchange=e=>localStorage.setItem('titan_mp_name',e.target.value.trim().slice(0,18));
+ }
+ async function ensureConnected(){if(db&&uid)return;const cfg=readCfg();if(!cfg)throw Error('First connect Firebase using the setup panel.');await connect(cfg)}
+ function lobby(msg=''){H(V,'<h1>TITAN Online Racing</h1><p class="sub">Create a private race room or join a friend with their room code.</p><div class="titan-card"><h2>Your racer</h2><input id="mpName" maxlength="18" value="'+escMP(localStorage.getItem('titan_mp_name')||'Player')+'" placeholder="Nickname"><button id="mpNameSave">Save name</button></div><div class="titan-card"><h2>Create a race</h2><p>Make a room and share its six-character code with friends.</p><button class="p" id="mpCreate">Create room</button></div><div class="titan-card"><h2>Join a race</h2><input id="mpJoinCode" maxlength="6" placeholder="ROOM CODE" style="text-transform:uppercase"><button id="mpJoin">Join room</button></div><p id="mpMsg" class="sub">'+escMP(msg)+'</p><p><button id="mpSetup">Firebase setup</button></p>');
+ document.getElementById('mpNameSave').onclick=()=>{localStorage.setItem('titan_mp_name',meName());setMsg('Racer name saved.')};
+ document.getElementById('mpSetup').onclick=()=>showSetup();
+ document.getElementById('mpCreate').onclick=async()=>{try{await ensureConnected();const code=codeGen();const ref=db.ref('titanRooms/'+code);await ref.set({host:uid,status:'waiting',passage,createdAt:firebase.database.ServerValue.TIMESTAMP,players:{[uid]:{name:meName(),progress:0,wpm:0,accuracy:100,finished:false,joinedAt:firebase.database.ServerValue.TIMESTAMP}}});enterRoom(code)}catch(e){setMsg(e.message||String(e))}};
+ document.getElementById('mpJoin').onclick=async()=>{try{await ensureConnected();const code=document.getElementById('mpJoinCode').value.trim().toUpperCase();if(!/^[A-Z0-9]{6}$/.test(code))throw Error('Enter a valid six-character room code.');const ref=db.ref('titanRooms/'+code),snap=await ref.once('value');if(!snap.exists())throw Error('Room not found. Check the code.');if(snap.val().status!=='waiting')throw Error('This race has already started.');await ref.child('players/'+uid).set({name:meName(),progress:0,wpm:0,accuracy:100,finished:false,joinedAt:firebase.database.ServerValue.TIMESTAMP});enterRoom(code)}catch(e){setMsg(e.message||String(e))}};
+ }
+ function enterRoom(code){detach();roomCode=code;roomRef=db.ref('titanRooms/'+code);roomListener=s=>{roomData=s.val();if(!roomData){setMsg('Room closed or not found.');return}renderRoom()};roomRef.on('value',roomListener);}
+ function renderRoom(){if(!roomData)return;const players=Object.entries(roomData.players||{});const isHost=roomData.host===uid;const status=roomData.status;const rows=players.map(([id,p])=>'<div class="titan-card"><div style="display:flex;justify-content:space-between;gap:8px"><b>'+escMP(p.name||'Player')+(id===roomData.host?' ★':'')+'</b><span>'+(p.finished?'FINISHED':Math.round(p.wpm||0)+' WPM')+'</span></div><div class="titan-meter"><i style="width:'+Math.max(0,Math.min(100,p.progress||0))+'%"></i></div><small>'+Math.round(p.accuracy||100)+'% accuracy · '+Math.round(p.progress||0)+'% complete</small></div>').join('');
+ if(status==='waiting'){H(V,'<h1>Race Lobby</h1><p class="sub">Room code</p><div class="titan-card" style="text-align:center"><div style="font-size:36px;letter-spacing:8px;font-weight:800">'+roomCode+'</div><button id="mpCopy">Copy room code</button><p>Share this code with your friends.</p></div><h2>Players ('+players.length+')</h2>'+rows+'<p>'+(isHost?'<button class="p" id="mpStart">Start race</button>':'Waiting for the room host to start…')+' <button id="mpLeave">Leave room</button></p><p id="mpMsg" class="sub"></p>');
+ document.getElementById('mpCopy').onclick=()=>{navigator.clipboard?.writeText(roomCode).then(()=>setMsg('Room code copied.')).catch(()=>setMsg('Room code: '+roomCode));};
+ document.getElementById('mpLeave').onclick=()=>{roomRef.child('players/'+uid).remove();detach();lobby('You left the room.')};
+ if(isHost)document.getElementById('mpStart').onclick=()=>roomRef.update({status:'racing',startedAt:firebase.database.ServerValue.TIMESTAMP,passage:roomData.passage||passage});
+ }else{renderRace(players)} }
+ function renderRace(players){const me=(roomData.players||{})[uid];if(!me){detach();lobby('You are no longer in this room.');return}const done=players.filter(x=>x[1].finished).length;H(V,'<h1>TITAN LIVE RACE</h1><p class="sub">Room '+roomCode+' · '+done+'/'+players.length+' finished</p><div class="titan-card"><div id="mpRaceText" style="font:18px/1.7 monospace;background:#101a32;color:#e9edff;padding:14px;border-radius:10px;max-height:150px;overflow:auto">'+escMP(roomData.passage||passage)+'</div><p id="mpRaceStatus">'+(me.finished?'You finished!': 'Race in progress — start typing below.')+'</p><input id="mpRaceInput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Tap here, then type the passage…" style="width:100%;padding:12px;font:16px monospace" '+(me.finished?'disabled':'')+'><div class="titan-meter" style="margin-top:10px"><i id="mpMyBar" style="width:'+(me.progress||0)+'%"></i></div></div><h2>Live leaderboard</h2><div id="mpPlayers">'+players.sort((a,b)=>(b[1].progress||0)-(a[1].progress||0)).map(([id,p],i)=>'<div class="titan-card"><b>'+(i+1)+'. '+escMP(p.name||'Player')+'</b> — '+Math.round(p.wpm||0)+' WPM · '+Math.round(p.progress||0)+'% '+(p.finished?'✓':'')+'<div class="titan-meter"><i style="width:'+Math.max(0,Math.min(100,p.progress||0))+'%"></i></div></div>').join('')+'</div><p><button id="mpLeave">Leave race</button></p>');
+ if(!raceStarted&&!me.finished)startTyping(roomData.passage||passage,roomData.startedAt);
+ document.getElementById('mpLeave').onclick=()=>{if(roomRef)roomRef.child('players/'+uid).remove();detach();lobby('You left the race.')};
+ }
+ function startTyping(text,startedAt){raceStarted=true;raceText=text;typed=0;correct=0;errors=0;const input=document.getElementById('mpRaceInput');if(!input)return;input.focus();let lastKey=0;
+ typingHandler=e=>{if(!raceStarted||e.ctrlKey||e.metaKey||e.altKey)return;if(e.key==='Backspace'){e.preventDefault();return}if(e.key.length!==1)return;e.preventDefault();if(typed>=raceText.length)return;const expected=raceText[typed];if(e.key===expected)correct++;else errors++;typed++;const pct=Math.round(typed/raceText.length*100),elapsed=Math.max(1,(Date.now()-(roomData.startedAt||Date.now()))/1000),wpm=Math.round((correct/5)/(elapsed/60)),acc=Math.round(correct/Math.max(1,typed)*100);const bar=document.getElementById('mpMyBar');if(bar)bar.style.width=pct+'%';const st=document.getElementById('mpRaceStatus');if(st)st.textContent=pct+'% complete · '+wpm+' WPM · '+acc+'% accuracy';const now=Date.now();if(now-lastKey>250||typed===raceText.length){lastKey=now;roomRef.child('players/'+uid).update({progress:pct,wpm,accuracy:acc,finished:typed>=raceText.length,finishedAt:typed>=raceText.length?firebase.database.ServerValue.TIMESTAMP:null});}if(typed>=raceText.length){raceStarted=false;document.removeEventListener('keydown',typingHandler);typingHandler=null;const st2=document.getElementById('mpRaceStatus');if(st2)st2.textContent='FINISHED! Your result: '+wpm+' WPM at '+acc+'% accuracy.';}};
+ document.addEventListener('keydown',typingHandler);
+ }
+ P.multiplayer=()=>{const cfg=readCfg();if(cfg){H(V,'<h1>TITAN Online Racing</h1><p class="sub">Connecting to your multiplayer service…</p><p id="mpMsg" class="sub"></p>');ensureConnected().then(()=>lobby()).catch(e=>showSetup(e.message||String(e)))}else showSetup()};
+ NV.push(['multiplayer','Online Racing','⚑']);
+})();
+</script>
+
+<style id="titan-v6-style">
+/* TITAN V6 — Focus Studio + Quick Jump */
+:root{--v6-cyan:#55e6ff;--v6-glass:rgba(15,29,53,.82);--v6-line:rgba(125,190,220,.2)}
+.v6-headbtn{margin-left:auto;border:1px solid rgba(105,226,255,.35);background:rgba(5,19,39,.55);color:#dffaff;border-radius:12px;padding:8px 13px;font-weight:700;letter-spacing:.2px}
+.v6-headbtn:hover{background:rgba(23,75,105,.75);border-color:var(--v6-cyan)}
+.v6-hero{position:relative;overflow:hidden;border:1px solid rgba(89,220,255,.24);border-radius:22px;padding:clamp(18px,4vw,30px);background:radial-gradient(circle at 85% 10%,rgba(0,211,255,.18),transparent 32%),linear-gradient(135deg,#102541,#0b1427 72%);box-shadow:0 18px 45px rgba(0,0,0,.2)}
+.v6-kicker{font-size:11px;letter-spacing:2.2px;font-weight:800;color:#62eaff}
+.v6-hero h1{font-size:clamp(25px,5vw,38px);margin:8px 0;color:#f2fbff}
+.v6-hero p{color:#a9c1d7;max-width:620px}
+.v6-timergrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(210px,.8fr);gap:14px;margin-top:14px}
+.v6-panel{background:linear-gradient(145deg,rgba(18,37,65,.96),rgba(9,20,38,.96));border:1px solid var(--v6-line);border-radius:18px;padding:18px;box-shadow:0 12px 30px rgba(0,0,0,.16)}
+.v6-time{font-size:clamp(48px,10vw,76px);line-height:1.05;font-weight:800;letter-spacing:-3px;text-align:center;color:#e9fbff;font-variant-numeric:tabular-nums;margin:18px 0}
+.v6-ring{width:min(220px,60vw);aspect-ratio:1;margin:10px auto;display:grid;place-items:center;border-radius:50%;background:conic-gradient(#40dcff var(--v6-progress,0%),rgba(100,160,190,.13) 0);position:relative}
+.v6-ring:before{content:"";position:absolute;inset:10px;border-radius:50%;background:#0c1a30;border:1px solid rgba(110,210,240,.16)}
+.v6-ring>div{z-index:1;text-align:center}
+.v6-ring small{display:block;color:#92aec6;letter-spacing:1.5px;font-weight:700}
+.v6-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.v6-actions button,.v6-preset{border:1px solid rgba(100,210,240,.25);background:#142c49;color:#e7faff;border-radius:11px;padding:10px 15px;font-weight:700}
+.v6-actions button.primary{background:linear-gradient(135deg,#1aa9ca,#147caa);border-color:#4be1ff;color:white}
+.v6-presetrow{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.v6-preset.active{background:#145b75;border-color:#55e6ff;box-shadow:0 0 0 2px rgba(85,230,255,.12)}
+.v6-mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.v6-mini>div{padding:14px;border:1px solid var(--v6-line);border-radius:14px;background:rgba(14,32,55,.75)}
+.v6-mini b{display:block;font-size:25px;color:#effcff}
+.v6-mini span{font-size:12px;color:#9cb8cd}
+.v6-note{font-size:13px;color:#9cb8cd;line-height:1.55}
+.v6-task{width:100%;padding:12px;border-radius:11px;border:1px solid rgba(115,190,220,.25);background:#09182b;color:#eafaff}
+.v6-task:focus{outline:2px solid #39cde9}
+.v6-modal{position:fixed;inset:0;z-index:9999;background:rgba(2,8,18,.76);backdrop-filter:blur(9px);display:grid;place-items:start center;padding:12vh 16px 20px}
+.v6-dialog{width:min(560px,100%);border:1px solid rgba(95,220,255,.3);border-radius:18px;background:#0c1a2e;box-shadow:0 25px 80px #0009;padding:16px;color:#e9faff}
+.v6-dialog input{width:100%;padding:14px;border-radius:11px;border:1px solid #28506c;background:#071323;color:#fff;font-size:16px}
+.v6-results{max-height:45vh;overflow:auto;margin-top:10px}
+.v6-result{display:flex;justify-content:space-between;gap:10px;padding:12px;border-radius:10px;color:#d9f5ff;text-decoration:none;border:1px solid transparent}
+.v6-result:hover,.v6-result:focus{background:#15324e;border-color:#3bc9e8;outline:none}
+.v6-result small{color:#8faec5}
+@media(max-width:680px){.v6-timergrid{grid-template-columns:1fr}.v6-headbtn{padding:7px 9px;font-size:12px}.v6-hero{border-radius:16px}.v6-panel{padding:14px}}
+</style>
+<script id="titan-v6-upgrade">
+(()=>{
+ 'use strict';
+ const $=s=>document.querySelector(s);
+ const storeKey='titan_v6_focus';
+ const read=()=>{try{return JSON.parse(localStorage.getItem(storeKey))||{completed:0,minutes:0,task:'',seconds:1500,mode:'focus'}}catch{return {completed:0,minutes:0,task:'',seconds:1500,mode:'focus'}}};
+ let data=read(),remaining=data.seconds||1500,chosen=25,running=false,interval=null;
+ const save=()=>{data.seconds=remaining;try{localStorage.setItem(storeKey,JSON.stringify(data))}catch{}};
+ const fmt=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+ const nav=document.querySelector('#nav');
+ if(typeof NV!=='undefined'&&typeof P!=='undefined'&&nav&&!NV.some(x=>x[0]==='focusstudio')){
+   NV.push(['focusstudio','Focus Studio','◷']);
+   const a=document.createElement('a');a.href='#focusstudio';a.dataset.id='focusstudio';a.title='Focus Studio';a.innerHTML='<i>◷</i><span>Focus Studio</span>';nav.appendChild(a);
+ }
+ function stop(){running=false;if(interval){clearInterval(interval);interval=null}}
+ function finish(){
+   stop();
+   if(data.mode==='focus'){data.completed=(data.completed||0)+1;data.minutes=(data.minutes||0)+chosen;data.mode='break';remaining=300;notify('Focus session complete. Take a short break.');}
+   else{data.mode='focus';remaining=1500;notify('Break complete. Ready for another focus session?');}
+   save();render();
+ }
+ function notify(msg){const n=document.createElement('div');n.textContent=msg;n.style.cssText='position:fixed;z-index:10000;bottom:22px;left:50%;transform:translateX(-50%);max-width:90vw;padding:13px 18px;border:1px solid #55dff8;border-radius:13px;background:#0b2036;color:#eaffff;box-shadow:0 12px 35px #0008;font-weight:700;text-align:center';document.body.appendChild(n);setTimeout(()=>n.remove(),3000)}
+ function tick(){if(remaining>0){remaining--;save();const t=$('#v6Time'),r=$('#v6Ring');if(t)t.textContent=fmt(remaining);if(r)r.style.setProperty('--v6-progress',((1-remaining/(chosen*60))*100)+'%');}if(remaining<=0)finish()}
+ function render(){
+   const focus=data.mode!=='break',total=focus?chosen*60:300;
+   remaining=Math.min(remaining||total,total);
+   const title=focus?'Deep focus':'Recovery break';
+   const task=data.task||'Choose one small goal and give it your full attention.';
+   $('#view').innerHTML=`
+    <section class="v6-hero">
+      <div class="v6-kicker">TITAN PERFORMANCE SYSTEM · V6</div>
+      <h1>Focus Studio</h1>
+      <p>A quiet workspace for focused practice. Set a session, choose one goal, and build consistency without distractions.</p>
+    </section>
+    <div class="v6-timergrid">
+      <section class="v6-panel">
+        <div style="text-align:center;color:#8fb6ce;font-size:12px;letter-spacing:2px;font-weight:800">CURRENT SESSION</div>
+        <h2 id="v6Mode" style="text-align:center;color:#e9fbff;margin:8px 0">${title}</h2>
+        <div class="v6-ring" id="v6Ring" style="--v6-progress:${((1-remaining/total)*100)}%">
+          <div><div class="v6-time" id="v6Time">${fmt(remaining)}</div><small>${focus?'FOCUS TIME':'BREAK TIME'}</small></div>
+        </div>
+        <div class="v6-presetrow">${[15,25,45].map(m=>`<button class="v6-preset ${chosen===m?'active':''}" data-min="${m}">${m} min</button>`).join('')}</div>
+        <div class="v6-actions">
+          <button class="primary" id="v6Start">${running?'Pause':'Start session'}</button>
+          <button id="v6Reset">Reset</button>
+          <button id="v6Switch">${focus?'Take a break':'Back to focus'}</button>
+        </div>
+        <p class="v6-note" style="text-align:center;margin:14px 0 0">Timer keeps running while you visit other pages in this app. Your progress is saved on this device.</p>
+      </section>
+      <aside class="v6-panel">
+        <div class="v6-kicker">YOUR FOCUS LOG</div>
+        <div class="v6-mini" style="margin-top:14px">
+          <div><b>${data.completed||0}</b><span>Sessions completed</span></div>
+          <div><b>${data.minutes||0}</b><span>Focus minutes</span></div>
+        </div>
+        <h3 style="color:#eafaff;margin:20px 0 8px">Today's mission</h3>
+        <p class="v6-note">Write a simple goal for this session. Keep it specific and achievable.</p>
+        <input class="v6-task" id="v6Task" maxlength="90" placeholder="e.g. Complete one typing lesson" value="${String(data.task||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}">
+        <p class="v6-note" id="v6Saved" style="min-height:18px">Saved privately on this device.</p>
+        <div style="margin-top:18px;padding:13px;border-radius:13px;background:rgba(45,160,190,.09);border:1px solid rgba(85,220,245,.17)">
+          <b style="color:#dffaff">FOCUS TIP</b>
+          <p class="v6-note" style="margin:6px 0 0">Put your phone aside, keep your hands relaxed, and aim for accuracy before speed.</p>
+        </div>
+      </aside>
+    </div>`;
+   $('#v6Start').onclick=()=>{
+     if(running){stop();$('#v6Start').textContent='Resume session';return}
+     running=true;$('#v6Start').textContent='Pause';interval=setInterval(tick,1000);
+   };
+   $('#v6Reset').onclick=()=>{stop();remaining=(data.mode==='break'?300:chosen*60);save();render()};
+   $('#v6Switch').onclick=()=>{stop();data.mode=focus?'break':'focus';remaining=focus?300:chosen*60;save();render()};
+   document.querySelectorAll('[data-min]').forEach(b=>b.onclick=()=>{if(data.mode==='break')return;chosen=Number(b.dataset.min);remaining=chosen*60;save();render()});
+   $('#v6Task').oninput=e=>{data.task=e.target.value;save();$('#v6Saved').textContent='Goal saved.'};
+ }
+ function showPalette(){
+   if($('#v6Palette'))return;
+   const modal=document.createElement('div');modal.className='v6-modal';modal.id='v6Palette';
+   modal.innerHTML='<div class="v6-dialog"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><b>QUICK JUMP</b><small style="color:#8fb6ce">ESC to close</small></div><input id="v6Search" placeholder="Search a page or feature…" autocomplete="off"><div class="v6-results" id="v6Results"></div></div>';
+   document.body.appendChild(modal);
+   const draw=()=>{const q=$('#v6Search').value.toLowerCase();const pages=(typeof NV!=='undefined'?NV:[]).filter(x=>(x[1]+' '+x[0]).toLowerCase().includes(q));$('#v6Results').innerHTML=pages.map(x=>`<a class="v6-result" href="#${x[0]}"><span>${x[2]} &nbsp; ${x[1]}</span><small>Open →</small></a>`).join('')||'<p class="v6-note">No matching pages found.</p>'};
+   $('#v6Search').oninput=draw;draw();modal.onclick=e=>{if(e.target===modal)modal.remove()};$('#v6Search').focus();
+ }
+ const head=document.querySelector('.tt');
+ if(head&&!$('#v6Quick')){const b=document.createElement('button');b.id='v6Quick';b.className='v6-headbtn';b.textContent='⌕ Quick jump';b.onclick=showPalette;head.appendChild(b)}
+ document.addEventListener('keydown',e=>{
+   if(e.key==='Escape'&&$('#v6Palette')){$('#v6Palette').remove();return}
+   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();showPalette()}
+ });
+ if(typeof P!=='undefined'){P.focusstudio=render}
+ if(location.hash==='#focusstudio')render();
+})();
+</script>
+
+</body></html>
